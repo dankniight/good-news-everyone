@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T06:20:14.561812+00:00",
+  "lastUpdated": "2026-11-29T05:39:39.076511+00:00",
   "sources": [
     {
       "name": "Good News Network",
@@ -23,13 +23,13 @@
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 62
+      "count": 61
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Canary Media",
@@ -45,6 +45,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "8 years after a deadly wildfire, young families are returning to this California school district",
+      "summary": "Surveying the wreckage in the weeks after the Camp Fire — tens of thousands of people displaced, 85 percent of the town’s buildings destroyed and all but one campus of Paradise Unified School District damaged — it was hard for Jake Timm to imagine when or if the town’s population might recover.",
+      "link": "https://grist.org/wildfires/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/11/k12-paradise-recovery-1.jpg",
+      "source": "Grist",
+      "published": "2026-11-28T14:00:00+00:00"
+    },
     {
       "title": "Community Outraged When Hospital Moves to Automate Healthcare Jobs With AI",
       "summary": "\"I hope every nurse walks out of there.\"",
@@ -3236,14 +3244,6 @@
       "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_212943538_S.jpg",
       "source": "The Optimist Daily",
       "published": "2026-10-19T00:00:53+00:00"
-    },
-    {
-      "title": "Hungary repeals anti-LGBTQ law, unlocking billions in EU funds",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Hungary’s parliament voted last Tuesday to repeal the 2021 Child Protection Law that banned the portrayal or promotion of homosexuality and transgender identities in schools and media.",
-      "link": "https://www.optimistdaily.com/2026/10/hungary-repeals-anti-lgbtq-law-unlocking-billions-in-eu-funds/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_82430258_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-19T00:00:01+00:00"
     }
   ]
 }
