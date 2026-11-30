@@ -1,50 +1,114 @@
 {
-  "lastUpdated": "2026-11-29T05:39:39.076511+00:00",
+  "lastUpdated": "2026-11-30T06:13:26.183007+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 202
+      "count": 210
     },
     {
       "name": "Positive News",
       "site": "https://www.positive.news",
       "color": "#E0A21B",
-      "count": 17
+      "count": 15
     },
     {
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 27
+      "count": 26
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 61
+      "count": 58
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 31
+      "count": 32
     },
     {
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 31
+      "count": 27
     },
     {
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 31
+      "count": 32
     }
   ],
   "articles": [
+    {
+      "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
+      "summary": "A passenger jet soars across the sky at 640 mph, its wings pummeled with wind and turbulence, challenging the plane’s operation and efficiency.",
+      "link": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/02/WestJet-cc-Lord-of-the-Wings.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-29T23:08:14+00:00"
+    },
+    {
+      "title": "Iconic Tree Honored in Gingerbread Version of Hadrian’s Wall Where Sycamore was Felled by Vandals",
+      "summary": "An artsy 71-year-old spent weeks designing, baking, and constructing Hadrian’s Wall out of gingerbread—the exact sweet spot where generations have photographed an iconic sycamore tree.",
+      "link": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Gingerbread-model-of-Sycamore-Gap-tree-and-Hadrians-Wall-SWNS.jpeg",
+      "source": "Good News Network",
+      "published": "2026-11-29T21:02:45+00:00"
+    },
+    {
+      "title": "Shedeur Sanders Pays for Everyone’s Groceries Waiting in Line at Cleveland Store for Thanksgiving (WATCH)",
+      "summary": "The Tuesday before Thanksgiving, when every shopper’s cart was full of turkey, stuffing, and rolls, the NFL quarterback Shedeur Sanders entered the Cleveland, Ohio, store and paid for everyone’s groceries.",
+      "link": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Shadeur-Sanders-YouTube-channel.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-29T15:42:22+00:00"
+    },
+    {
+      "title": "How the bipartisan permitting bill could drive up natural gas exports",
+      "summary": "U.S. exports of natural gas are surging, and legislation moving through Congress could boost them even higher.",
+      "link": "https://grist.org/energy/how-the-bipartisan-permitting-bill-could-drive-up-natural-gas-exports/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/11/baaja-faq.jpg?quality=75&strip=all&w=768",
+      "source": "Grist",
+      "published": "2026-11-29T14:00:00+00:00"
+    },
+    {
+      "title": "Cyberpunk Vibes Intensify as Sketchy Solar Arrays Sweep the Nation",
+      "summary": "\"They're forcing us to do this.\"",
+      "link": "https://futurism.com/science-energy/cyberpunk-diy-balcony-solar-energy-photovoltaic",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/11/sketchy-solar-arrays-sweep-nation.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-11-29T12:50:00+00:00"
+    },
+    {
+      "title": "Good News in History, November 29",
+      "summary": "127 years ago today, FC Barcelona was founded by a combination of Spanish, Swiss, and English footballers. It has grown to be perhaps the most iconic football club on Earth, with a die-hardest fan base, a mountain of trophies and awards, and a memory bank that contains the on-field artistry of many…",
+      "link": "https://www.goodnewsnetwork.org/events061129/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/FC_Barcelona.png",
+      "source": "Good News Network",
+      "published": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "title": "‘Worthless’ Chinese Coins in Shoebox Sell for $36k After Plumed Hat is Spotted – ‘The Ultimate Sleeper’",
+      "summary": "A collection of “worthless” Chinese coins kept in a plastic bag and dumped in a shoebox has sold for a staggering $36,000 (£28k) after a bidding war was sparked by an elaborate plumed hat.",
+      "link": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Chinese-coins-Hansons-Auctioneers-via-SWNS-cropped.jpeg",
+      "source": "Good News Network",
+      "published": "2026-11-28T18:34:09+00:00"
+    },
+    {
+      "title": "Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward",
+      "summary": "Tiny “robots” that can deliver lifesaving treatments to the brain have been developed. The bots—which look like miniature asymmetric balloons—can treat neurological disorders as well as diseases like cancer, reports the Caltech scientists.",
+      "link": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
+      "source": "Good News Network",
+      "published": "2026-11-28T16:30:11+00:00"
+    },
     {
       "title": "8 years after a deadly wildfire, young families are returning to this California school district",
       "summary": "Surveying the wreckage in the weeks after the Camp Fire — tens of thousands of people displaced, 85 percent of the town’s buildings destroyed and all but one campus of Paradise Unified School District damaged — it was hard for Jake Timm to imagine when or if the town’s population might recover.",
@@ -52,6 +116,54 @@
       "image_url": "https://grist.org/wp-content/uploads/2026/11/k12-paradise-recovery-1.jpg",
       "source": "Grist",
       "published": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "title": "Small Town Gets a Superhero: ‘Banana Man’ Peels Around on a Bike Leaving Smiles in His Wake",
+      "summary": "Baltimore has a Batman. Long Beach has a Spiderman. Now, Linton, Indiana, has a Banana Man—and his greatest appeal is bringing the town together.",
+      "link": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-28T13:19:37+00:00"
+    },
+    {
+      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
+      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-28-2026/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-28T11:00:56+00:00"
+    },
+    {
+      "title": "Good News in History, November 28",
+      "summary": "Happy 83rd Birthday to singer-songwriter and composer Randy Newman. Best known for his distinctive voice and film scores for 8 Pixar films—as well as Ragtime, Meet the Parents, and The Natural—he was hailed as the greatest songwriter alive by Paul McCartney.",
+      "link": "https://www.goodnewsnetwork.org/events061128/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2017/11/randy-newman-cc-Angela-George.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-28T08:00:00+00:00"
+    },
+    {
+      "title": "Two of World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
+      "summary": "The world’s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide.",
+      "link": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/11/Rice-farmers-in-Bangladesh.-Image-Water-Alternatives-Photos-CC-BY-SA-3-via-Flickr.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-27T20:00:43+00:00"
+    },
+    {
+      "title": "Asphalt Artworks Are Making People Drive More Safely, New Studies Find",
+      "summary": "Studies examining US road intersections seem to suggest that colorful pavement art paired with other safety improvements make people safer drivers.",
+      "link": "https://www.goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/AAI-in-Talahassee-credit-Kevin-Willis-©-released.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-27T19:40:42+00:00"
+    },
+    {
+      "title": "Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless",
+      "summary": "In a viral video, a man and his dog walk up to what appears to be a red Amazon postal locker, but instead of pulling out a parcel, he pulls out a blanket, a meal, and a bag of dog food.",
+      "link": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-BeHeard-Movement-via-Instagram.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-27T19:30:37+00:00"
     },
     {
       "title": "Community Outraged When Hospital Moves to Automate Healthcare Jobs With AI",
@@ -62,12 +174,28 @@
       "published": "2026-11-27T16:52:00+00:00"
     },
     {
+      "title": "Meet the Teen Whose Invention Will Prevent Kids with Autism from Getting Lost–Like He Did",
+      "summary": "A teen who got lost as a 7-year-old has now built a GPS tracking device for preventing children with autism from wandering off, despite having no experience in manufacturing.",
+      "link": "https://www.goodnewsnetwork.org/teen-who-got-lost-as-a-child-now-launchers-gps-tracker-for-autistic-children-who-wander/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Ashwin-Chunchu-holding-the-StepSafe-device-credit-supplied-to-GNN.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-27T16:30:13+00:00"
+    },
+    {
       "title": "Making Peace With a Himalayan ‘Ghost’",
       "summary": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their livestock farther from their village, Saspotse, for grazing.",
       "link": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
       "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_2638176191-scaled.jpg",
       "source": "Reasons to be Cheerful",
       "published": "2026-11-27T08:00:59+00:00"
+    },
+    {
+      "title": "Good News in History, November 27",
+      "summary": "Happy Birthday to Bill Nye “The Science Guy” who turns 71 today. Nye, a science educator, comedian, and author is best known as the host of the PBS children’s science show, Bill Nye the Science Guy.",
+      "link": "https://www.goodnewsnetwork.org/events061127/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Bill-Nye-CC-NASA.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-27T08:00:00+00:00"
     },
     {
       "title": "Town Rewards a Woman Whose Thanksgiving Meal Feeds Thousands with a New Car",
@@ -3116,134 +3244,6 @@
       "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/shutterstock_2546714637-scaled.jpg",
       "source": "Reasons to be Cheerful",
       "published": "2026-10-20T08:00:27+00:00"
-    },
-    {
-      "title": "Will a second US city tax billion-dollar firms to fund clean energy?",
-      "summary": "Amy Winton doesn’t like that she has to depend on fossil gas for her restaurant, Mexican taquería Pandita in Eugene, Oregon.",
-      "link": "https://www.canarymedia.com/articles/clean-energy/eugene-ballot-measure-tax-companies-climate-fund",
-      "image_url": "https://img.canarymedia.com/content/uploads/Eugene-OR.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=679fa554aac91725367e888465ba0d9e",
-      "source": "Canary Media",
-      "published": "2026-10-20T07:30:00+00:00"
-    },
-    {
-      "title": "The new certification scheme helping solar farms become havens for wildlife",
-      "summary": "A new solar certification scheme encourages developers to create better habitats for wildlife alongside clean electricity generation",
-      "link": "https://www.positive.news/environment/the-new-certification-scheme-helping-solar-farms-become-havens-for-wildlife/",
-      "image_url": "https://positivenews.kinsta.cloud/wp-content/uploads/2026/10/20220713_122129.jpg",
-      "source": "Positive News",
-      "published": "2026-10-20T07:00:20+00:00"
-    },
-    {
-      "title": "Good News in History, October 20",
-      "summary": "76 years ago today, Tom Petty, was born in Gainesville, Florida. As an 11-year-old he met Elvis Presley, which sparked his love of rock and roll.",
-      "link": "https://www.goodnewsnetwork.org/events061020/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2017/10/Tom-Petty-Album-Cover-Released.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-20T07:00:00+00:00"
-    },
-    {
-      "title": "A Dutch startup is making concrete that grows its own moss",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Most building materials are designed to resist the elements, to stay sealed and unchanged for as long as possible.",
-      "link": "https://www.optimistdaily.com/2026/10/a-dutch-startup-is-making-concrete-that-grows-its-own-moss/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_68561537_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-20T00:00:58+00:00"
-    },
-    {
-      "title": "The surprising history of pumpkins: from ancient staple to autumn icon",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Pumpkin spice lattes, jack-o’-lanterns, and Thanksgiving pies: pumpkins are the unofficial mascots of fall.",
-      "link": "https://www.optimistdaily.com/2026/10/the-surprising-history-of-pumpkins-from-ancient-staple-to-autumn-icon/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/8152946_m-1024x686.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-20T00:00:55+00:00"
-    },
-    {
-      "title": "Mozambique Protects the ‘Butterfly Forest’ of Mount Mabu, Home to 200 Species",
-      "summary": "A government decree published on August 24th set aside 23,000 acres as the Mount Mabu Community Conservation Area in Mozambique.",
-      "link": "https://www.goodnewsnetwork.org/mozambique-protects-the-butterfly-forest-of-mount-mabu-home-to-200-species/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Mount-Mabu-in-Mozambique-credit-httpsdoi.org10.3897zse.92.9948-CC-4.0.-Int.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-19T18:30:41+00:00"
-    },
-    {
-      "title": "This geothermal startup produced a tiny bit of power from the seafloor",
-      "summary": "A tiny power plant notched a big win last month off the coast of Oregon: For nearly 30 seconds, it generated electricity using the heat of an underwater volcano.",
-      "link": "https://www.canarymedia.com/articles/geothermal/geothermal-startup-power-seafloor-drilling",
-      "image_url": "https://img.canarymedia.com/content/uploads/Copy-of-Adelie_On_Guardian-106.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=d9b66993e39265de8d0240d1365b9064",
-      "source": "Canary Media",
-      "published": "2026-10-19T16:00:00+00:00"
-    },
-    {
-      "title": "Unprecedented Collab Between China and The Met Uncovers Secrets of Huge Chinese Mural in NYC",
-      "summary": "A major arts and heritage conservation project in China has born unexpected fruit thousands of miles away in New York City.",
-      "link": "https://www.goodnewsnetwork.org/unprecedented-collab-between-china-and-the-met-uncovers-secrets-of-chinese-mural-during-exhaustive-reproduction/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/From-the-Met-public-domain.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-19T15:30:49+00:00"
-    },
-    {
-      "title": "Brazil Ends Long Tradition of 6-Day Workweek via Constitutional Amendment",
-      "summary": "With Brazil’s senate voting 75 to 1 in favor, one wonders what took them so long? The nation was one of the richest in the world that still had a customary 6-day workweek, with fulltime employment considered 44 hours, rather than the 40 we know of in the US.",
-      "link": "https://www.goodnewsnetwork.org/brazil-ends-long-tradition-of-6-day-workweek-via-constitutional-amendment/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Brazils-Senate-chamber-credit-Wilson-DiasABr-Agencia-Brasil-CC-3.0-Br.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-19T13:00:17+00:00"
-    },
-    {
-      "title": "Simple ‘Soil Steaming’ Found as Effective Replacement for Chemicals in Organic Strawberry Farming",
-      "summary": "A mere puff of steam could be the ticket to much larger and reliable strawberry yields in California, the LA Times reported.",
-      "link": "https://www.goodnewsnetwork.org/simple-soil-steaming-found-as-effective-replacement-for-chemicals-in-organic-strawberry-farming/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/strawberr-unsplash.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-19T11:00:50+00:00"
-    },
-    {
-      "title": "A Wall Meant to Divide Is Uniting Left and Right in Texas",
-      "summary": "In August, videos of bulldozers ripping up the mouth of the iconic Santa Elena Canyon in Texas’ Big Bend went viral, propelling one of the country’s most remote national parks into the national spotlight.",
-      "link": "https://reasonstobecheerful.world/behind-the-remarkable-resistance-to-trumps-big-bend-wall/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/IMG_9553-scaled-e1792091783224.jpg",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-10-19T08:00:14+00:00"
-    },
-    {
-      "title": "A cleaner solution to America’s aluminum crunch is hiding in landfills",
-      "summary": "A global supply shortage and U.S. tariffs have roiled the aluminum market this year, putting greater pressure on the United States to produce more of its own metal.",
-      "link": "https://www.canarymedia.com/articles/clean-aluminum/how-to-recover-more-scrap-metal-us",
-      "image_url": "https://img.canarymedia.com/content/uploads/SWC-bags-3.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45fe66a0fa464235e2447c0f92f3467f",
-      "source": "Canary Media",
-      "published": "2026-10-19T07:30:00+00:00"
-    },
-    {
-      "title": "Illinois needs batteries. Will a new incentive program help?",
-      "summary": "Illinois has built out large amounts of renewables in the past decade to reach its mandate of 100% clean energy by 2050 .",
-      "link": "https://www.canarymedia.com/articles/batteries/illinois-storage-procurement-incentives-results",
-      "image_url": "https://img.canarymedia.com/content/uploads/NY-battery.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=56becf10127dd20f8afa32ea30f9cfaa",
-      "source": "Canary Media",
-      "published": "2026-10-19T07:30:00+00:00"
-    },
-    {
-      "title": "Volunteers became salmon, deer and earthworms. Then they set out to save their river",
-      "summary": "An experiment is helping a Somerset community see its landscape through the eyes of wildlife – and plot a 30-year route to change it",
-      "link": "https://www.positive.news/society/volunteers-became-salmon-deer-and-earthworms-then-they-set-out-to-save-their-river/",
-      "image_url": "https://positivenews.kinsta.cloud/wp-content/uploads/2026/10/Atlantic-Salmon-001-©-Darren-Honeywill-2026.jpg",
-      "source": "Positive News",
-      "published": "2026-10-19T07:00:44+00:00"
-    },
-    {
-      "title": "Good News in History, October 19",
-      "summary": "6 years ago today, the high-profile sale of a Ming Dynasty artwork brought the world not only into contact with the most remarkable painting of a stone ever made, but also the depth of the Chinese relationship with the natural world.",
-      "link": "https://www.goodnewsnetwork.org/events061019/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/10/One-of-the-ten-views-of-Lingbi-Rock-fair-use.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-19T07:00:00+00:00"
-    },
-    {
-      "title": "How one small device is solving the apartment solar access problem",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM An Australian device that splits rooftop solar power across an entire apartment building just won the country’s top design honor.",
-      "link": "https://www.optimistdaily.com/2026/10/how-one-small-device-is-solving-the-apartment-solar-access-problem/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_212943538_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-19T00:00:53+00:00"
     }
   ]
 }
