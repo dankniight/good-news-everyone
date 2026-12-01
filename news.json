@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-30T06:13:26.183007+00:00",
+  "lastUpdated": "2026-12-01T14:19:06.304774+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 210
+      "count": 205
     },
     {
       "name": "Positive News",
@@ -17,19 +17,19 @@
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 26
+      "count": 27
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 58
+      "count": 61
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 32
+      "count": 34
     },
     {
       "name": "Canary Media",
@@ -41,10 +41,106 @@
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 32
+      "count": 31
     }
   ],
   "articles": [
+    {
+      "title": "The ocean is awash in data. The challenge is seeing what matters.",
+      "summary": "Far off Panama’s southwestern coast, underwater mountains rise from the Pacific Ocean along a protected marine area, the Cordillera de Coiba.",
+      "link": "https://grist.org/sponsored/the-ocean-is-awash-in-data-the-challenge-is-seeing-what-matters/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/11/GettyImages-539799453.jpg",
+      "source": "Grist",
+      "published": "2026-12-01T14:08:34+00:00"
+    },
+    {
+      "title": "Switching to heat pumps could save Southern US households $252 a year",
+      "summary": "There’s a certain dread that creeps around during the high heat of summer and darkest days of winter. You’re at home enjoying blasts of cool or hot air and suddenly the flow turns room-temperature, or shuts off altogether.",
+      "link": "https://grist.org/energy/switching-to-heat-pumps-could-save-southern-u-s-households-252-a-year/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/10/GettyImages-2226699222.jpeg?quality=75&strip=all&w=768",
+      "source": "Grist",
+      "published": "2026-12-01T09:45:00+00:00"
+    },
+    {
+      "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+      "summary": "In the summer of 2024, 53-year-old Suryaba Jadeja was struggling to work in the fields in the heat in Surendranagar, an arid district in Gujarat.",
+      "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Heenaben-Dave-talking-to-women-salt-pan-workers-about-heat-adaptation-measures-in-Gujarat.-Pic-courtesy-SEWA.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-01T08:00:51+00:00"
+    },
+    {
+      "title": "Debunking 3 winter animal myths about bears, birds and squirrels",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every winter, the same small stories come back out with the scarves and the snow shovels.",
+      "link": "https://www.optimistdaily.com/2026/12/debunking-3-winter-animal-myths-about-bears-birds-and-squirrels/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-cute-squirrel-sitting-Depositphotos_178556948_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-01T00:00:28+00:00"
+    },
+    {
+      "title": "A 700,000-woman trial will test AI breast cancer screening in the UK",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Nearly 700,000 women across the UK will be invited to join EDITH, the world’s largest trial of AI breast cancer screening, with recruitment already underway at Cambridge University Hospitals, the first of 30 sites.",
+      "link": "https://www.optimistdaily.com/2026/12/a-700000-woman-trial-will-test-ai-breast-cancer-screening-in-the-uk/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/professional-female-doctor-examines-results-Depositphotos_678376058_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-01T00:00:24+00:00"
+    },
+    {
+      "title": "Uber Drivers Are Flocking to EVs",
+      "summary": "This story was originally published by Canary Media. U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit.",
+      "link": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Canary-EV-chart.webp",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-11-30T14:58:47+00:00"
+    },
+    {
+      "title": "The surprising climate benefits of modernizing air traffic control",
+      "summary": "Air traffic control is designed first and foremost to ensure aircraft move through the sky safely. But modernizing the aging infrastructure used to do that could also help reduce aviation’s impact on the climate.",
+      "link": "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/10/eVTOL-electric-aviation-Hyde-County-EMS-paramedics-electric-airplane.jpeg?quality=75&strip=all&w=768",
+      "source": "Grist",
+      "published": "2026-11-30T09:45:00+00:00"
+    },
+    {
+      "title": "Americans are mad at utilities, but public-power measures keep failing",
+      "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win.",
+      "link": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
+      "image_url": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
+      "source": "Canary Media",
+      "published": "2026-11-30T08:30:00+00:00"
+    },
+    {
+      "title": "Record oil prices boost heat pumps in New England",
+      "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it.",
+      "link": "https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england",
+      "image_url": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
+      "source": "Canary Media",
+      "published": "2026-11-30T08:30:00+00:00"
+    },
+    {
+      "title": "7 ways to keep your house warm this winter and pay less for it",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The cheapest heat is the heat you don’t waste. A handful of small adjustments, most of them free, can keep your house warm through the coldest months while taking real money off your heating bill, and the biggest one involves turning the thermostat down when no…",
+      "link": "https://www.optimistdaily.com/2026/11/7-ways-to-keep-your-house-warm-this-winter-and-pay-less-for-it/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/young-woman-red-hair-enjoys-Depositphotos_857431494_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-11-30T00:00:33+00:00"
+    },
+    {
+      "title": "Why climate lawsuits in Canada keep winning ground, one case at a time",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Canada produces less than two percent of the world’s greenhouse gas emissions.",
+      "link": "https://www.optimistdaily.com/2026/11/why-climate-lawsuits-in-canada-keep-winning-ground-one-case-at-a-time/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/law-theme-judge-antique-gavel-Depositphotos_188227458_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-11-30T00:00:30+00:00"
+    },
+    {
+      "title": "7 ways to keep your house warm this winter and pay less for it",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The cheapest heat is the heat you don’t waste. A handful of small adjustments, most of them free, can keep your house warm through the coldest months while taking real money off your heating bill, and the biggest one involves turning the thermostat down when no…",
+      "link": "https://www.optimistdaily.com/2026/11/7-ways-to-keep-your-house-warm-this-winter-and-pay-less-for-it-2/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/young-woman-red-hair-enjoys-Depositphotos_857431494_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-11-30T00:00:29+00:00"
+    },
     {
       "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
       "summary": "A passenger jet soars across the sky at 640 mph, its wings pummeled with wind and turbulence, challenging the plane’s operation and efficiency.",
@@ -3148,102 +3244,6 @@
       "image_url": "https://www.positive.news/wp-content/uploads/2026/10/IAN-RANKIN-Portrait-Louise-Mather-2024.jpg-1.jpeg",
       "source": "Positive News",
       "published": "2026-10-21T09:20:24+00:00"
-    },
-    {
-      "title": "At the Wall of Wind, engineers blow homes apart to learn how to save them",
-      "summary": "The first signs of trouble are subtle. The vinyl skirting flutters. Siding near the roofline pulls away. Then the 12 massive fans arrayed across the 14-foot-high Wall of Wind accelerate in unison, forcing air across the laboratory at highway speeds.",
-      "link": "https://grist.org/housing/at-the-wall-of-wind-engineers-blow-homes-apart-to-learn-how-to-save-them/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/10/Wall-of-wind_cinderblocks.jpg",
-      "source": "Grist",
-      "published": "2026-10-21T08:45:00+00:00"
-    },
-    {
-      "title": "New Mexico’s transition to clean energy is actually ahead of schedule",
-      "summary": "New Mexico boasts stark landscapes unlike anywhere else, a clearly defined regional cuisine built around fiery Hatch chiles, and cultural centers that predate the United States by several centuries.",
-      "link": "https://www.canarymedia.com/articles/clean-energy/new-mexico-transition-ahead-of-schedule",
-      "image_url": "https://img.canarymedia.com/content/uploads/wind-new-mexico.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=29e9b2c9d77784963486da42e78ffc66",
-      "source": "Canary Media",
-      "published": "2026-10-21T07:30:00+00:00"
-    },
-    {
-      "title": "New York to build state’s first two utility-scale thermal networks",
-      "summary": "For the past four years, the UpgradeNY coalition of clean energy, environmental, and labor groups has been pushing New York regulators to approve projects that could switch entire neighborhoods from fossil gas to clean electric heating — and to do it without undermining fossil gas utility jobs and…",
-      "link": "https://www.canarymedia.com/articles/geothermal/new-york-first-utility-scale-thermal-network",
-      "image_url": "https://img.canarymedia.com/content/uploads/Haverstraw_NY_Skyline.JPG?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=aa9c6003c3b97afc4f45350cd335e556",
-      "source": "Canary Media",
-      "published": "2026-10-21T07:30:00+00:00"
-    },
-    {
-      "title": "Good News in History, October 21",
-      "summary": "86 years ago today, Ernest Hemingway’s novel For Whom the Bell Tolls was first published. A story about a young American volunteer who joined the government of Spain as a guerrilla fighter during the Spanish Civil War, a conflict that was widely viewed as a dress rehearsal for the Second World War…",
-      "link": "https://www.goodnewsnetwork.org/events061021/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/10/For-Whom-the-Bell-Tolls-cover-fairuse.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-21T07:00:00+00:00"
-    },
-    {
-      "title": "Fall nostalgia: why your nervous system reaches for reruns when autumn arrives",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every fall, something happens in the body before it happens in the mind. The smell of wood smoke drifting through a cracked window, the particular weight of October light slanting across the floor, and suddenly you’re somewhere else entirely, back in a kitchen…",
-      "link": "https://www.optimistdaily.com/2026/10/fall-nostalgia-why-your-nervous-system-reaches-for-reruns-when-autumn-arrives/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_912520928_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-21T00:00:39+00:00"
-    },
-    {
-      "title": "World’s tallest wind turbine reaches 1,197 feet in Germany",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The world’s tallest wind turbine just reached full height in Germany. GICON‘s pilot turbine in Schipkau, eastern Germany, now stands 365 meters (1,197 feet) tall from base to blade tip, making it Germany’s second-tallest structure after Berlin’s TV tower.",
-      "link": "https://www.optimistdaily.com/2026/10/worlds-tallest-wind-turbine-reaches-1197-feet-in-germany/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_813864502_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-21T00:00:19+00:00"
-    },
-    {
-      "title": "Student Plays Truly Epic Birthday Prank on High School Principal Who Changed His Life (WATCH)",
-      "summary": "There’s viral—and then there’s the video that recently dropped on social media platforms of Georgia high schoolers playing the prank of a lifetime on their principal.",
-      "link": "https://www.goodnewsnetwork.org/student-plays-truly-epic-birthday-prank-on-high-school-principal-who-changed-his-life-watch/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Screengrabs-Lauren-Cantrell-via-Facebook.png",
-      "source": "Good News Network",
-      "published": "2026-10-20T18:30:00+00:00"
-    },
-    {
-      "title": "Isle of Jersey Expands Marine Protections to Cover 21% of Territorial Waters",
-      "summary": "The self-governing British Isle of Jersey announced in late August it would increase its percentage of protected waters by 15%.",
-      "link": "https://www.goodnewsnetwork.org/isle-of-jersey-expands-marine-protections-to-cover-21-of-territorial-waters/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Jersey-as-seen-from-Copernicus-Sentinel-2-credit-ESA-CC-3.0.-SA-IGO.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-20T15:30:53+00:00"
-    },
-    {
-      "title": "Google’s DeepMind Quietly Hiring Nuclear Physicists",
-      "summary": "The ideal candidate will be familiar with policy related to \"stockpile stewardship, nonproliferation, arms control, or threat reduction.\"",
-      "link": "https://futurism.com/artificial-intelligence/google-deepmind-nuclear-physicists-weapon-ai-lab",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/10/google-deepmind-nuclear-physicists-weapon-ai-lab.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-10-20T14:09:15+00:00"
-    },
-    {
-      "title": "Texas Man Finds More Than $128,000 on Top of a Bank’s ATM–and Returns Every Dollar",
-      "summary": "A man and a woman stopping at a Texas ATM noticed a bag lying atop the machine. Every inch of the bag was stuffed with money, yet the anonymous Samaritan immediately called the Lewisville Police Department.",
-      "link": "https://www.goodnewsnetwork.org/texas-man-finds-more-than-128000-on-top-of-a-banks-atm-and-returns-every-dollar/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/maxresdefault-4.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-20T13:00:43+00:00"
-    },
-    {
-      "title": "Man Proposes to His Girlfriend After They Were Struck by Lightning–She Restarted His Heart Twice",
-      "summary": "Nick Broderick describes the moment he decided to marry his girlfriend Eva as electric: it was as if he were struck by lightning.",
-      "link": "https://www.goodnewsnetwork.org/man-proposes-to-his-girlfriend-after-they-were-struck-by-lightning-she-restarted-his-heart-twice/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Nick-and-Eva-Broderick-on-their-hike-which-nearly-killed-them-credit-Nick-Broderick.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-20T11:00:16+00:00"
-    },
-    {
-      "title": "There Are Ways to Reduce Campus Sexual Assaults. Will More Colleges Use Them?",
-      "summary": "This story was originally published by The Understory. When I was a student at Cornell University, I read the book “Fraternity Gang Rape” by Peggy Reeves Sanday for one of my classes.",
-      "link": "https://reasonstobecheerful.world/there-are-ways-to-reduce-campus-sexual-assaults-will-more-colleges-use-them/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/shutterstock_2546714637-scaled.jpg",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-10-20T08:00:27+00:00"
     }
   ]
 }
