@@ -1,50 +1,98 @@
 {
-  "lastUpdated": "2026-12-01T14:19:06.304774+00:00",
+  "lastUpdated": "2026-12-02T20:07:40.575554+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 205
+      "count": 201
     },
     {
       "name": "Positive News",
       "site": "https://www.positive.news",
       "color": "#E0A21B",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 27
+      "count": 28
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 61
+      "count": 63
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 34
+      "count": 36
     },
     {
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 31
+      "count": 30
     }
   ],
   "articles": [
+    {
+      "title": "What We’re Reading: An Access-Centered Rave",
+      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here.",
+      "link": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2024/03/NEW-YORK-TIMES-LOGO.png",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-02T15:18:14+00:00"
+    },
+    {
+      "title": "These AI tools could help get clean power onto the grid faster",
+      "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid.",
+      "link": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+      "image_url": "https://img.canarymedia.com/content/uploads/West-Palm-Beach-power-lines_GettyImages-2153308849.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45e24d9d1e74a877cea2378e6e52c09c",
+      "source": "Canary Media",
+      "published": "2026-12-02T08:30:00+00:00"
+    },
+    {
+      "title": "Electric vehicles are now outselling gasoline cars in Europe",
+      "summary": "The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.",
+      "link": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/12/battery-electric-vehicles-EVs-outsell-gasoline-Europe-EU-Union.jpeg",
+      "source": "Grist",
+      "published": "2026-12-02T07:00:00+00:00"
+    },
+    {
+      "title": "Congress passed a bill that speeds up clean energy. Environmentalists hate it.",
+      "summary": "Climate activists have spent years urging America to build more clean energy projects, and to do so quickly. It is, many argue, the only way to avert a deeper global crisis.",
+      "link": "https://grist.org/energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/11/baaja-faq.jpg?quality=75&strip=all&w=768",
+      "source": "Grist",
+      "published": "2026-12-02T00:15:27+00:00"
+    },
+    {
+      "title": "What to feed birds in winter to keep your feeder busy until spring",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM There’s something about a frosty morning that makes you want to look after the small creatures outside your window.",
+      "link": "https://www.optimistdaily.com/2026/12/what-to-feed-birds-in-winter-to-keep-your-feeder-busy-until-spring/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/the-european-robin-erithacus-rubecula-Depositphotos_34676653_XL-1024x787.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-02T00:00:50+00:00"
+    },
+    {
+      "title": "A $40 HIV prevention shot is now arriving in countries across Africa",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A twice-yearly HIV prevention shot that costs about $28,000 a year in the U.S. is now arriving in Africa for roughly $40.",
+      "link": "https://www.optimistdaily.com/2026/12/a-40-hiv-prevention-shot-is-now-arriving-in-countries-across-africa/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/vaccine-bottles-Depositphotos_2162303_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-02T00:00:05+00:00"
+    },
     {
       "title": "The ocean is awash in data. The challenge is seeing what matters.",
       "summary": "Far off Panama’s southwestern coast, underwater mountains rise from the Pacific Ocean along a protected marine area, the Cordillera de Coiba.",
@@ -3196,54 +3244,6 @@
       "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_55785253_S.jpg",
       "source": "The Optimist Daily",
       "published": "2026-10-22T00:00:12+00:00"
-    },
-    {
-      "title": "Strangers Help 86-Year-Old Who’s Been Building a 62-foot Boat in his Yard Since 1987 (WATCH)",
-      "summary": "An 86-year-old man named Dale has spent nearly four decades welding a 62-foot steel boat in his front yard. Now, a wave of kindness is bringing his long-held dream within reach—just when it seemed to be beyond his reach.",
-      "link": "https://www.goodnewsnetwork.org/total-strangers-help-86-year-old-man-make-40-year-dream-reality/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/benfhhh.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-21T18:30:34+00:00"
-    },
-    {
-      "title": "Random Ohio Town Turns Into Scene From ‘Silent Hill’ After Massive Chemical Leak",
-      "summary": "\"I can't see out my window.\"",
-      "link": "https://futurism.com/science-energy/toledo-ohio-chemical-leak-explosion",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/10/toledo-ohio-chemical-leak-explosion.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-10-21T16:57:19+00:00"
-    },
-    {
-      "title": "Japan Successfully Launches Mission to Bring Home the First-Ever Martian Moon Samples",
-      "summary": "In a stellar step forward for planetary science, Japan successfully launched a spacecraft on October 19th, headed for the mysterious moons of Mars.",
-      "link": "https://www.goodnewsnetwork.org/japan-launches-first-mission-mars-moon-samples/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/04/solar-eclipse-on-Mars-by-JPL-NASA.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-21T16:00:45+00:00"
-    },
-    {
-      "title": "Scientists Discover a Simple, Low-Energy Way to Recycle Acrylic Glass into Brand-New Material",
-      "summary": "Researchers at ETH Zurich have found a practical new method that breaks down acrylic glass—known by the brand name Plexiglas—almost entirely into its original building blocks, making high-quality recycling realistic and affordable for the first time.",
-      "link": "https://www.goodnewsnetwork.org/scientists-discover-way-to-recycle-acrylic-glass-into-brand-new-material/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/acrylic-glass-plexiglass-credit-Unsplash-e1792497349349.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-21T13:00:45+00:00"
-    },
-    {
-      "title": "10-Year-Old Dog Found After a Month Lost in Yellowstone",
-      "summary": "A 10-year-old Jack Russell terrier named Luna was happily reunited with her owners after surviving more than a month on her own in Yellowstone National Park.⁠ Luna escaped on Sept.",
-      "link": "https://www.goodnewsnetwork.org/10-year-old-dog-found-month-lost-in-yellowstone/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/849575391_1127940682909652_807340687886918863_n-e1792414065589.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-21T11:00:41+00:00"
-    },
-    {
-      "title": "‘Writing is a way of dealing with things’",
-      "summary": "Scottish author Ian Rankin talks about making sense of difficult experiences through fiction, and giving away a share of his success",
-      "link": "https://www.positive.news/lifestyle/arts/writing-is-a-way-of-dealing-with-things-ian-rankin/",
-      "image_url": "https://www.positive.news/wp-content/uploads/2026/10/IAN-RANKIN-Portrait-Louise-Mather-2024.jpg-1.jpeg",
-      "source": "Positive News",
-      "published": "2026-10-21T09:20:24+00:00"
     }
   ]
 }
