@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-02T20:07:40.575554+00:00",
+  "lastUpdated": "2026-12-03T23:48:12.537228+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 201
+      "count": 208
     },
     {
       "name": "Positive News",
       "site": "https://www.positive.news",
       "color": "#E0A21B",
-      "count": 14
+      "count": 12
     },
     {
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 28
+      "count": 27
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 63
+      "count": 60
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 36
+      "count": 33
     },
     {
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 28
+      "count": 30
     },
     {
       "name": "Futurism",
@@ -46,12 +46,164 @@
   ],
   "articles": [
     {
+      "title": "New permitting reform law could boost geothermal power plants",
+      "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country.",
+      "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+      "image_url": "https://img.canarymedia.com/content/uploads/Calipatria-geothermal-energy-plant_GettyImages-95806216.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=cffa3f072743e21101606e5ff51e9a4e",
+      "source": "Canary Media",
+      "published": "2026-12-03T22:00:00+00:00"
+    },
+    {
+      "title": "Hard to Recycle PVC Plastic Turned into Valuable Engine Lubricants",
+      "summary": "Virginia Tech chemical engineers have developed a process that converts one of the hardest-to-recycle plastics, polyvinyl chloride (PVC), into a key component in lubricants such as engine oil.",
+      "link": "https://www.goodnewsnetwork.org/hard-to-recycle-pvc-plastic-turned-into-valuable-engine-lubricants/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Professor-Guoliang-Liu-holding-up-samples-of-his-labs-recycled-PVC-plastic-turned-engine-oil-credit-Virginia-Tech-released.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-03T19:30:10+00:00"
+    },
+    {
+      "title": "Why are California regulators rubber-stamping utility rate hikes?",
+      "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis.",
+      "link": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
+      "image_url": "https://img.canarymedia.com/content/uploads/CW-risingutility-16.9.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=5f19ec60a7d7f31f08e0bfab29731205",
+      "source": "Canary Media",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "title": "Dolly Parton’s Final Prayer for Unity that Bono Just Shared with the World",
+      "summary": "Dolly Parton had one last message of unity, and now Bono is sharing it with the world. Just two months before her death, Parton and Bono recorded the duet ‘Torn,’ a prayer for Americans and anyone else to stop fighting with each other and find common ground.",
+      "link": "https://www.goodnewsnetwork.org/dolly-parton-bono-last-prayer-unity/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-2.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-03T15:47:45+00:00"
+    },
+    {
+      "title": "Massachusetts Golf Course Is Becoming a Wetland Wonderland with $2.8 Million for Rewilding",
+      "summary": "It used to be a diverse natural wetland before it became a golf course, but now the 105-acre Pine Grove property in Massachusetts is getting a third life as a naturally restored park.",
+      "link": "https://www.goodnewsnetwork.org/massachusetts-golf-course-is-becoming-a-wetland-wonderland-with-2-8-million-for-rewilding/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-beaver-dam-on-the-old-Pine-Grove-Golf-Course-credit-City-of-Northampton-Office-of-Planning-and-Sustainability.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-03T14:30:37+00:00"
+    },
+    {
+      "title": "Internet Raises over $119K for 79-year-old DoorDash Driver after Viral Video",
+      "summary": "When 79-year-old DoorDash deliveryman Brian Patrick delivered food to Diana Seo’s Prosper, Texas home, he needed the support of his cane to get up the stairs to her front door.",
+      "link": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Brian-Patrick-Diana-Seo-courtesy-of-Diana-Seo-GoFundMe.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-03T14:10:46+00:00"
+    },
+    {
+      "title": "World’s Largest Electric Ferries Will Do 40 Knots and Charge in 30 Minutes When They Debut in 2028",
+      "summary": "Electric ferryboats set to ply a route between Danish islands will feature one of the largest maritime purchase of battery systems in history as the industry seeks to further decarbonize.",
+      "link": "https://www.goodnewsnetwork.org/worlds-largest-electric-ferries-will-do-40-knots-and-charge-in-30-minutes-when-they-debut-in-2028/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-rendering-of-the-ferry-that-will-carry-the-massive-batteries-credit-AYK-Energy-released.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-03T12:30:04+00:00"
+    },
+    {
+      "title": "How Seahorses Came Home to the Gulf of Naples",
+      "summary": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected.",
+      "link": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/20260711_213037.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-03T08:00:37+00:00"
+    },
+    {
+      "title": "Good News in History, December 3",
+      "summary": "61 years ago today, the sixth album by The Beatles was released—Rubber Soul. With the 14 new songs, the British band expanded their sound using a wide range of instruments.",
+      "link": "https://www.goodnewsnetwork.org/events131202/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rubber-Soul-600px.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-03T08:00:33+00:00"
+    },
+    {
+      "title": "Asking AI instead of a coworker may be costing you more than you think",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM It used to be that a quick question meant rolling your chair over to the next desk.",
+      "link": "https://www.optimistdaily.com/2026/12/asking-ai-instead-of-a-coworker-may-be-costing-you-more-than-you-think/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/millennial-african-american-woman-is-Depositphotos_532335740_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-03T00:00:26+00:00"
+    },
+    {
+      "title": "410 rope bridges for sloths are reconnecting Costa Rica’s canopy",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Cameras watching a sample of the roughly 410 rope bridges for sloths on Costa Rica’s Caribbean coast have recorded more than 22,000 wildlife crossings, according to the Sloth Conservation Foundation, which installed them.",
+      "link": "https://www.optimistdaily.com/2026/12/410-rope-bridges-for-sloths-are-reconnecting-costa-ricas-canopy/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/three-toed-sloth-looking-Depositphotos_26637723_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-03T00:00:14+00:00"
+    },
+    {
+      "title": "In rare reversal, Idaho county overturns ban on clean energy",
+      "summary": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it.",
+      "link": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+      "image_url": "https://img.canarymedia.com/content/uploads/image_2026-12-02-215756_wcec.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=83f650136b07962318c3fcf06b49238b",
+      "source": "Canary Media",
+      "published": "2026-12-02T22:00:00+00:00"
+    },
+    {
+      "title": "Transmission lines are the big winner of new permitting reform bill",
+      "summary": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields.",
+      "link": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+      "image_url": "https://img.canarymedia.com/content/uploads/BAAJA_four-senators-and-sign_AP26273622276202.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=169325b2a4ca61c32b1340efa58841c4",
+      "source": "Canary Media",
+      "published": "2026-12-02T21:00:00+00:00"
+    },
+    {
+      "title": "A $23 Million Boost to Protect Pacific Island Ecosystems Threatened by Invasive Species",
+      "summary": "“There are 30,000 islands in the Pacific, and we restore a handful every year. So, at the rate we’re going, we’ll need to work for the next few hundred years and we don’t want to be doing that.",
+      "link": "https://www.goodnewsnetwork.org/nonprofit-aims-to-restore-native-ecosystem-on-80-pacific-islands-thanks-to-government-giving/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tonga-scenery-at-an-area-slated-for-conservation-credit-Julie-Sullivan-supplied-by-Island-Conservation.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T18:30:22+00:00"
+    },
+    {
+      "title": "Hundreds Show Up to Honor Army Veteran Who Died Without Relatives (WATCH)",
+      "summary": "An Army veteran who died at 94 was given a remarkable send-off by hundreds of strangers, many of them fellow veterans, who showed up in the cold to make sure he wasn’t laid to rest alone.",
+      "link": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T16:30:17+00:00"
+    },
+    {
       "title": "What We’re Reading: An Access-Centered Rave",
       "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here.",
       "link": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
       "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2024/03/NEW-YORK-TIMES-LOGO.png",
       "source": "Reasons to be Cheerful",
       "published": "2026-12-02T15:18:14+00:00"
+    },
+    {
+      "title": "The Boys and the Bees Finds Joy, Wonder and a Little Bravery on a Georgia Farm",
+      "summary": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy.",
+      "link": "https://www.goodnewsnetwork.org/the-boys-and-the-bees-finds-joy-wonder-and-a-little-bravery-on-a-georgia-farm/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T15:10:07+00:00"
+    },
+    {
+      "title": "Charities Set to Receive Billions as Warren Buffett (‘the People’s Billionaire’) Makes Good on Promise",
+      "summary": "While the world remembers Warren Buffett as one of history’s most successful stock pickers, and the man who transformed a struggling textile company into a trillion-dollar business conglomerate—his final decades were defined by a quieter and more radical ambition: giving nearly all of it away with…",
+      "link": "https://www.goodnewsnetwork.org/warren-buffett-philanthropy/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T14:01:30+00:00"
+    },
+    {
+      "title": "Lake Chad More Than Doubles in Size Over 25 Years, Upending Reputation as Symbol of the Climate Crisis",
+      "summary": "Since the new millennium, the water volume in a vital North African lake has more than doubled, opening up irrigation potential for over 60 million acres of farmable land, home some 30 million people.",
+      "link": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lake-Chad-in-2018-NASA-public-domain.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T14:00:22+00:00"
+    },
+    {
+      "title": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
+      "summary": "A major reforestation effort is underway along a Texas river devastated by catastrophic flooding, with volunteers painstakingly collecting 850,000 seeds from native trees to help grow a new forest of bald cypress.",
+      "link": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cypress-trees-near-water-Roi-Han-Unsplash.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T12:30:49+00:00"
     },
     {
       "title": "These AI tools could help get clean power onto the grid faster",
@@ -62,6 +214,14 @@
       "published": "2026-12-02T08:30:00+00:00"
     },
     {
+      "title": "Good News in History, December 2",
+      "summary": "Happy 43rd Birthday to Aaron Rodgers, the Hall of Fame-bound NFL quarterback best known for his consistency, accuracy, and completions in the end zone.",
+      "link": "https://www.goodnewsnetwork.org/events061202/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/Aaron-Rodgers-going-down-the-tunnel-at-Lambeau-in-2008-CC-2.0.-SA-CPacker.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-02T08:00:00+00:00"
+    },
+    {
       "title": "Electric vehicles are now outselling gasoline cars in Europe",
       "summary": "The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.",
       "link": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
@@ -70,7 +230,7 @@
       "published": "2026-12-02T07:00:00+00:00"
     },
     {
-      "title": "Congress passed a bill that speeds up clean energy. Environmentalists hate it.",
+      "title": "Trump signed a bill that speeds up clean energy. Environmentalists hate it.",
       "summary": "Climate activists have spent years urging America to build more clean energy projects, and to do so quickly. It is, many argue, the only way to avert a deeper global crisis.",
       "link": "https://grist.org/energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it/",
       "image_url": "https://grist.org/wp-content/uploads/2026/11/baaja-faq.jpg?quality=75&strip=all&w=768",
@@ -94,12 +254,44 @@
       "published": "2026-12-02T00:00:05+00:00"
     },
     {
+      "title": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+      "summary": "If you had 30 seconds to offer someone words of comfort, inspiration, or advice, what would you say? A British creator, inspired by an uplifting message from a stranger he’ll never meet, decided to build a platform to allow others to experience the same: a message of support from someone they’ll…",
+      "link": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Collage-credit-Good-News-Network.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-01T19:30:10+00:00"
+    },
+    {
+      "title": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+      "summary": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing.",
+      "link": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Target-employee-Kerry-Stroh-presenting-her-check-courtesy-of-Target.png",
+      "source": "Good News Network",
+      "published": "2026-12-01T16:31:07+00:00"
+    },
+    {
       "title": "The ocean is awash in data. The challenge is seeing what matters.",
       "summary": "Far off Panama’s southwestern coast, underwater mountains rise from the Pacific Ocean along a protected marine area, the Cordillera de Coiba.",
       "link": "https://grist.org/sponsored/the-ocean-is-awash-in-data-the-challenge-is-seeing-what-matters/",
       "image_url": "https://grist.org/wp-content/uploads/2026/11/GettyImages-539799453.jpg",
       "source": "Grist",
       "published": "2026-12-01T14:08:34+00:00"
+    },
+    {
+      "title": "He Found His Late Grandfather’s Truck for Sale. The Owner Gave it to Him as a Surprise",
+      "summary": "A Michigan man was shocked to see his grandfather’s tow truck after a seller turned down his lowball cash offer in order to give it to him for free.",
+      "link": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cole-Schmidt-left-with-Rob-Allor-after-Allor-delivered-a-tow-truck-belonging-to-Schmidts-late-grandfather-supplied-to-WA-Post-as-a-courtesy-of-Rob-Allor.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-01T14:00:16+00:00"
+    },
+    {
+      "title": "‘One in a Million’ Yellow Fish with Mutated Pigmentation Caught by Scientists",
+      "summary": "Described by US Fish and Wildlife Service biologists as “one-in-a-million,” scientists working on Lake Ontario hooked a native fish with a vibrant yellow pigmentation.",
+      "link": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-FWS.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-01T12:30:43+00:00"
     },
     {
       "title": "Switching to heat pumps could save Southern US households $252 a year",
@@ -118,6 +310,14 @@
       "published": "2026-12-01T08:00:51+00:00"
     },
     {
+      "title": "Good News in History, December 1",
+      "summary": "71 years ago today, the seamstress Rosa Parks refused to obey an order from a bus driver to give up her seat to a white man and was arrested for violating Montgomery, Alabama’s racial segregation laws.",
+      "link": "https://www.goodnewsnetwork.org/events061201/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rosa-parks-w-MLKing-Jr-pubdomain.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-01T08:00:00+00:00"
+    },
+    {
       "title": "Debunking 3 winter animal myths about bears, birds and squirrels",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every winter, the same small stories come back out with the scarves and the snow shovels.",
       "link": "https://www.optimistdaily.com/2026/12/debunking-3-winter-animal-myths-about-bears-birds-and-squirrels/",
@@ -134,12 +334,44 @@
       "published": "2026-12-01T00:00:24+00:00"
     },
     {
+      "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
+      "summary": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy academic gown with gold trim.",
+      "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.38.12PM.png",
+      "source": "Good News Network",
+      "published": "2026-11-30T19:16:36+00:00"
+    },
+    {
+      "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
+      "summary": "For just a few hours, 28 London black cabs were transformed into festive sleighs as the drivers took sick children around the city to see its famous Christmas lights.",
+      "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-30T16:30:27+00:00"
+    },
+    {
       "title": "Uber Drivers Are Flocking to EVs",
       "summary": "This story was originally published by Canary Media. U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit.",
       "link": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
       "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Canary-EV-chart.webp",
       "source": "Reasons to be Cheerful",
       "published": "2026-11-30T14:58:47+00:00"
+    },
+    {
+      "title": "‘Rubik’s Cube Molecule’ Promises Shapeshifting Semiconductors for Biotechnology",
+      "summary": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues.",
+      "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-graphical-abstract-of-Shine-Huangs-work-credit-Shine-Huang-via-Canadian-Light-Source.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-30T14:00:20+00:00"
+    },
+    {
+      "title": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
+      "summary": "A historic Niagara Falls power station is set to be spared from decay and turned into a luxury hotel with dramatic views of the falls just a few hundred yards away.",
+      "link": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-rendering-of-the-Toronto-Power-Generating-Station-as-a-hotel-credit-Pearle-Hospitality-released.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-30T12:30:59+00:00"
     },
     {
       "title": "The surprising climate benefits of modernizing air traffic control",
@@ -164,6 +396,14 @@
       "image_url": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
       "source": "Canary Media",
       "published": "2026-11-30T08:30:00+00:00"
+    },
+    {
+      "title": "Good News in History, November 30",
+      "summary": "150 years ago today, the golden funerary “Mask of Agamemnon” was pulled from the remains of a tomb on Mycenae by archeologist Heimlich Schliemann in one of the most famous archaeological finds in history, not least because a debate on the authenticity of the mask remained heated for most of the…",
+      "link": "https://www.goodnewsnetwork.org/events061130/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/MaskOfAgamemnon.jpg",
+      "source": "Good News Network",
+      "published": "2026-11-30T08:00:00+00:00"
     },
     {
       "title": "7 ways to keep your house warm this winter and pay less for it",
@@ -3004,246 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/pablo-picasso-with-painting.jpg",
       "source": "Good News Network",
       "published": "2026-10-25T07:00:00+00:00"
-    },
-    {
-      "title": "Star Clusters in Van Gogh’s Starry Night Matches Taurus Sky From July 1889, Shows Study",
-      "summary": "The sky painted by Vincent Van Gogh in The Starry Night matches the sky in July of 1889, the year he immortalized the French horizon.",
-      "link": "https://www.goodnewsnetwork.org/stars-in-van-gogh-starry-night-matches-sky-in-july-1889/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Stars-in-Van-Goghs-The-Starry-Night-1889-match-with-the-Hyades-cluster-in-July-of-1889.jpeg",
-      "source": "Good News Network",
-      "published": "2026-10-24T17:19:53+00:00"
-    },
-    {
-      "title": "Minnesota Worker Jumps Onto Runaway School Bus to Save 18 Kids After Driver has Seizure",
-      "summary": "Luckily, this 27-year-old was taking a break at work on a slow Monday in Minnesota—because his actions, jumping on a moving school bus, saved 18 students and their bus driver.",
-      "link": "https://www.goodnewsnetwork.org/st-paul-man-jumps-onto-runaway-school-bus-saves-18-children/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/surveillance-video-of-school-bus-Ya-Bricks-Snacks-and-Tobacco.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-24T14:14:30+00:00"
-    },
-    {
-      "title": "New U.S. National Park Preserves ‘Land of Standing-Up Rocks’ and its Apache Culture in Arizona",
-      "summary": "The U.S. has designated a new National Park in Arizona, preserving the distinctive landscape known as Chiricahua, the land of ‘Standing-Up Rocks’.",
-      "link": "https://www.goodnewsnetwork.org/new-us-national-park-preserves-land-of-standing-up-rocks/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Balancing-rocks-in-Chiricahua-National-Park-by-NPS-released.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-24T13:00:11+00:00"
-    },
-    {
-      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
-      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-10-24-2026/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-24T10:00:24+00:00"
-    },
-    {
-      "title": "Good News in History, October 24",
-      "summary": "Happy 41st Birthday to Wayne Rooney, former Manchester United talisman and captain of the England national team.",
-      "link": "https://www.goodnewsnetwork.org/events061024/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/10/Manchester_United_v_Wigan_Athletic_January_2017_06.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-24T07:00:00+00:00"
-    },
-    {
-      "title": "The planet’s vital signs are getting worse. One of the easiest fixes is your diet.",
-      "summary": "A new report examining more than a dozen of the Earth’s life-sustaining systems paints a pretty bleak picture.",
-      "link": "https://grist.org/food-and-agriculture/the-planets-vital-signs-are-getting-worse-one-of-the-easiest-fixes-is-your-diet/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/10/fossil-fuel-oil-american-dream.jpg?quality=75&strip=all&w=768",
-      "source": "Grist",
-      "published": "2026-10-23T18:53:14+00:00"
-    },
-    {
-      "title": "Rescuers Ensure Orphaned Baby Walrus Gets a Second Chance (LOOK)",
-      "summary": "Found alone and oppressed by scavengers on a remote northern Alaska beach, an orphaned Pacific walrus calf now has a new home at SeaWorld Orlando.",
-      "link": "https://www.goodnewsnetwork.org/rescuers-ensure-orphaned-baby-walrus-gets-a-second-chance-look/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/A-USFWS-Intern-and-Annautaq-credit-supplied-to-GNN-by-SeaWorld-Orlando-Stephanie-Bechara-cropped.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-23T18:30:31+00:00"
-    },
-    {
-      "title": "Podcast Transcript October 23rd, 2026— Hungary repeals anti-LGBTQ law, world’s tallest wind turbine, and why fall makes you reach for reruns",
-      "summary": "Episode Description: Germany just finished building the world’s tallest wind turbine: 1,197 feet tall, and built without a crane.",
-      "link": "https://www.optimistdaily.com/2026/10/podcast-transcript-october-23rd-2026-hungary-repeals-anti-lgbtq-law-worlds-tallest-wind-turbine-and-why-fall-makes-you-reach-for-reruns/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-14-1024x1024.png",
-      "source": "The Optimist Daily",
-      "published": "2026-10-23T16:30:54+00:00"
-    },
-    {
-      "title": "One Teacher’s Idea for Daily Positivity Practice Sweeps Through His Elementary School",
-      "summary": "A Kansas Elementary School teacher is earning the praise of his community for sending children home full of positive affirmations.",
-      "link": "https://www.goodnewsnetwork.org/one-teachers-idea-for-daily-positivity-practice-sweeps-through-his-elementary-school/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/maxresdefault-6.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-23T15:30:59+00:00"
-    },
-    {
-      "title": "3 Italian ‘Hobbits’ Searched for Irishman’s ‘Precious’ Wedding Ring for Days Before Bringing it to His Home",
-      "summary": "A man’s misfortunate on vacation turned into a story fit for a fantasy novel, as complete strangers came to his rescue inspired by The Lord of the Rings.",
-      "link": "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Irishman-Patrick-Mohr-second-from-left-holds-up-his-wedding-ring-alongside-the-three-Italian-friends-who-found-it-provided-to-CBC-by-Patrick-Mohr.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-23T13:00:12+00:00"
-    },
-    {
-      "title": "Vines Produce Bigger, Healthier Wine Grapes When Grown Under Solar Panels",
-      "summary": "Solar panels grown above grapevines substantially increased the development and fruit production of the crop—all while generating clean energy.",
-      "link": "https://www.goodnewsnetwork.org/vines-produce-bigger-healthier-wine-grapes-when-grown-under-solar-panels/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/credit-supplied-to-PV-Magazine-by-Giuseppe-Ferrara.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-23T11:00:15+00:00"
-    },
-    {
-      "title": "How ‘Artivism’ Is Driving the Resistance in Paris",
-      "summary": "Suddenly Darth Vader climbs up onto a chair in front of the Hôtel de Ville in Paris. Clad in all black, he swings his sword like a conductor’s baton while 200 musicians and volunteers, most in their early twenties, get ready.",
-      "link": "https://reasonstobecheerful.world/paris-student-protests-orchestra-artistic-expression/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/DSC09137-scaled.jpg",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-10-23T08:00:26+00:00"
-    },
-    {
-      "title": "As US grid batteries surge, risk of fires plummets",
-      "summary": "See more from Canary Media’s ​“Chart of the Week” column . Battery fires are like shark attacks: frightening events that loom cinematically large in the American psyche and almost never actually happen.",
-      "link": "https://www.canarymedia.com/articles/batteries/us-grid-batteries-fire-risk",
-      "image_url": "https://img.canarymedia.com/content/uploads/COTW-battery-safety-take-2.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=dc1a2e84b79570b0dd08e88888da6fef",
-      "source": "Canary Media",
-      "published": "2026-10-23T07:30:00+00:00"
-    },
-    {
-      "title": "Good News in History, October 23",
-      "summary": "Happy 50th Birthday to Ryan Reynolds, the always-handsome and hilarious Canadian actor who first starred in the sitcom Two Guys and a Girl in 1998, then rose to fame in a range of films like The Proposal and Green Lantern.",
-      "link": "https://www.goodnewsnetwork.org/events061023/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Deadpoll-and-Ryan-Reynolds-in-2019-Dick-Thomas-Johnson-cc.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-23T07:00:00+00:00"
-    },
-    {
-      "title": "What went right this week: how rewilding can ‘save’ low-lying islands, plus more",
-      "summary": "Rewilding gave low-lying islands hope, a basic income trial showed promise, and a Bangladeshi factory won an award, plus more",
-      "link": "https://www.positive.news/society/good-news-stories-from-week-43-of-2026/",
-      "image_url": "https://positivenews.kinsta.cloud/wp-content/uploads/2026/10/iStock-900706714.jpg",
-      "source": "Positive News",
-      "published": "2026-10-23T05:00:52+00:00"
-    },
-    {
-      "title": "New research identifies the exact spot where Alzheimer’s protein tangles lock in",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Researchers at Northwestern University and UC Santa Barbara identified a specific contact point on tau proteins where the misfolding that drives Alzheimer’s disease begins.",
-      "link": "https://www.optimistdaily.com/2026/10/new-research-identifies-the-exact-spot-where-alzheimers-protein-tangles-lock-in/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/pathological-phosphorylation-yellow-tau-proteins-Depositphotos_250900006_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-23T00:00:57+00:00"
-    },
-    {
-      "title": "The Giving Grove: how Kansas City’s free community orchards became a national model",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM It is harvest time in Kansas City, and at Kansas City Academy, students are stepping outside during lunch to pick jujubes straight off the trees.",
-      "link": "https://www.optimistdaily.com/2026/10/the-giving-grove-how-kansas-citys-free-community-orchards-became-a-national-model/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/jujube-05-Depositphotos_10053331_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-23T00:00:57+00:00"
-    },
-    {
-      "title": "A Towering Figure of Tolerance From 2,500 Years Ago Has Found a New Home in Atlanta",
-      "summary": "This week, crews installed a 29-foot bronze statue of Cyrus the Great in Atlanta, an ancient Persian king might seem like an unlikely addition to the city To the people who spent years bringing him here, however, there’s no more fitting place in America for a man who authored what’s sometimes…",
-      "link": "https://www.goodnewsnetwork.org/a-towering-figure-of-tolerance-from-2500-years-ago-has-found-a-new-home-in-atlanta/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/1ed67e1b-5689-495c-8a2b-35b2e83bba17.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-22T23:28:14+00:00"
-    },
-    {
-      "title": "Europe’s hottest summer ever was also its deadliest — by far",
-      "summary": "Climate scientists have already established that Europe’s sweltering summer was the hottest on record. Now they are saying it was likely the deadliest as well, with their models showing that the extreme heat led to more than 50,000 excess deaths in cities alone.",
-      "link": "https://grist.org/extreme-heat/europes-hottest-summer-ever-was-also-its-deadliest-by-far/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/09/GettyImages-2284641859s.jpeg?quality=75&strip=all&w=768",
-      "source": "Grist",
-      "published": "2026-10-22T23:01:00+00:00"
-    },
-    {
-      "title": "‘World’s Largest Deforestation Project’ Halted Early, Saving Potentially 4 Million Acres",
-      "summary": "Indonesian authorities have paused, and perhaps ended, the “world’s largest deforestation project. Having achieved self-sufficiency in rice cultivation some 3 years ahead of a government schedule, around 4 million acres of rainforest, swamps, and peatlands across large Indonesian islands will be…",
-      "link": "https://www.goodnewsnetwork.org/indonesia-calls-an-early-halt-to-worlds-largest-deforestation-project-saving-potentially-4-million-acres/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Land-clearned-in-South-Papua-for-rice-and-sugar-cultivation-credit-Yusuf-Wahil-Mighty-Earth.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-22T18:30:59+00:00"
-    },
-    {
-      "title": "What kind of virtual power plant would you choose?",
-      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it every Thursday via Substack.",
-      "link": "https://www.canarymedia.com/articles/virtual-power-plants/what-virtual-power-plant-would-you-choose",
-      "image_url": "https://img.canarymedia.com/content/uploads/CW-vpp-16.9.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=6c7418faedce1d37ce093a7de9efc558",
-      "source": "Canary Media",
-      "published": "2026-10-22T16:30:00+00:00"
-    },
-    {
-      "title": "Major Supermarket Begins Wide-Scale Tests to Bring Heritage Apple Varieties to Market",
-      "summary": "See these apples here? They rank among the most consumed worldwide—and one of Europe’s largest supermarkets would like to see that changed.",
-      "link": "https://www.goodnewsnetwork.org/major-supermarket-begins-wide-scale-tests-to-bring-heritage-apple-varieties-to-market/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Golden-Delicious-SweeTango-Granny-Smith-and-Gala-apples-by-Dllu-CC-BY-SA-4.0.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-22T15:30:32+00:00"
-    },
-    {
-      "title": "Coconut Oil Could Make Great Sustainable Jet Fuel, Pioneering Experiments Demonstrate",
-      "summary": "Great for frying, perfect for your skin, and irreplicable in a ketogenic diet, coconut oil is a wonderful product.",
-      "link": "https://www.goodnewsnetwork.org/coconut-oil-could-make-great-sustainable-jet-fuel-pioneering-experiments-demonstrate/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/coconut-oil-unsplash.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-22T13:00:14+00:00"
-    },
-    {
-      "title": "Samoan Island Witnesses Explosion of Native Wildlife Following Removal of Invasive Rats and Pigs",
-      "summary": "Just one year after ecological restoration efforts on Samoa, forests, wildlife, and food resources are showing remarkable signs of recovery.",
-      "link": "https://www.goodnewsnetwork.org/samoan-island-witnesses-explosion-of-native-wildlife-following-removal-of-invasive-rats-and-pigs/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Credit-Island-Conservation-Cozette-Romero.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-22T11:00:10+00:00"
-    },
-    {
-      "title": "The farmer growing a future under Ghana’s trees",
-      "summary": "Cocoa farmer Susana Afrifa Ankrah is helping show how protecting forests can sustain livelihoods and build resilience to a changing climate",
-      "link": "https://www.positive.news/society/the-farmer-growing-a-future-under-ghanas-trees/",
-      "image_url": "https://www.positive.news/wp-content/uploads/2026/10/SharedLand_Story03b_WebHeader_1800x1080.jpg",
-      "source": "Positive News",
-      "published": "2026-10-22T08:44:40+00:00"
-    },
-    {
-      "title": "California just showed how home batteries will radically remake the grid",
-      "summary": "Until recently, you’ve had no choice but to be a passive participant in the electrical grid, paying exorbitantly for the juice that flows into your home.",
-      "link": "https://grist.org/solutions/california-just-showed-how-home-batteries-will-radically-remake-the-grid/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/07/GettyImages-1025875324d.jpeg?quality=75&strip=all&w=768",
-      "source": "Grist",
-      "published": "2026-10-22T08:15:00+00:00"
-    },
-    {
-      "title": "The Door-to-Door Technique That Actually Changes Minds",
-      "summary": "One weekend, a canvasser — let’s call her Cindy — was out door-knocking and found a gentleman at home. After establishing that he’d heard of gender transition surgeries for minors, a topic that’s become a major focal point across the U.S. in the run-up to the midterm elections, Cindy asked...",
-      "link": "https://reasonstobecheerful.world/the-door-to-door-technique-defying-americas-political-division/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/B-PromoCanvassing10-3-105-b-scaled.png",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-10-22T08:00:35+00:00"
-    },
-    {
-      "title": "Good News in History, October 22",
-      "summary": "51 years ago today, Venera 9, the Soviet Union orbiter-lander spacecraft, became the first mission to enter orbit around Venus, and to return images from the surface of another planet.",
-      "link": "https://www.goodnewsnetwork.org/events061022/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/10/replica-of-Venera-9-credit-Stolbovsky-CC-4.0.-SA-Copy.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-22T07:00:00+00:00"
-    },
-    {
-      "title": "How kites and ancient design are replacing fuel in Antarctic exploration",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The last time a team completed a comparable crossing of Antarctica’s interior, they burned through roughly 170,000 liters (about 45,000 gallons) of fuel to do it.",
-      "link": "https://www.optimistdaily.com/2026/10/how-kites-and-ancient-design-are-replacing-fuel-in-antarctic-exploration/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/WindSled_2017-1024x557.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-22T00:00:52+00:00"
-    },
-    {
-      "title": "Is this nut the most underrated sleepy-time snack? Here’s what the sleep research says",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM You’re doing everything right at bedtime: you stay away from screens after nine, take a soothing dark shower, sip on that herbal tea cooling on the nightstand, and maintain a reasonably consistent sleep schedule.",
-      "link": "https://www.optimistdaily.com/2026/10/is-this-nut-the-most-underrated-sleepy-time-snack-heres-what-the-sleep-research-says/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_55785253_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-22T00:00:12+00:00"
     }
   ]
 }
