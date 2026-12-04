@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-03T23:48:12.537228+00:00",
+  "lastUpdated": "2026-12-04T12:58:18.351815+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 208
+      "count": 205
     },
     {
       "name": "Positive News",
@@ -17,13 +17,13 @@
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 27
+      "count": 28
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 60
+      "count": 61
     },
     {
       "name": "Grist",
@@ -35,7 +35,7 @@
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Futurism",
@@ -45,6 +45,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
+      "summary": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots.",
+      "link": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/apple-orchard-unsplash.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-04T12:30:17+00:00"
+    },
+    {
+      "title": "The US is bad at building big power lines. That might change.",
+      "summary": "See more from Canary Media’s ​“Chart of the Week” column . The U.S. has a transmission problem: It’s not building high-voltage power lines fast enough to keep up with soaring electricity demand and make the grid cleaner.",
+      "link": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
+      "image_url": "https://img.canarymedia.com/content/uploads/transmission-COTW.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=547b3ead77286b0ec6818951bbc4a6e1",
+      "source": "Canary Media",
+      "published": "2026-12-04T08:30:00+00:00"
+    },
+    {
+      "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+      "summary": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time.",
+      "link": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+      "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f386.png",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-04T08:00:11+00:00"
+    },
+    {
+      "title": "Good News in History, December 4",
+      "summary": "111 years ago today, Henry Ford launched a ‘Peace Ship’ during World War I sailing toward Europe ”to get the boys out of the trenches by Christmas.",
+      "link": "https://www.goodnewsnetwork.org/events061204/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2017/12/Oscar-II-Peace-Ship-Henry-Ford-pubdomain.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-04T08:00:00+00:00"
+    },
+    {
+      "title": "How dogs process human speech: consonants first, just like us",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM People talk to dogs constantly. We narrate walks, ask questions we don’t expect answers to and repeat the same few phrases dozens of times a day.",
+      "link": "https://www.optimistdaily.com/2026/12/how-dogs-process-human-speech-consonants-first-just-like-us/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/happy-young-man-hat-hugging-Depositphotos_655083412_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-04T00:00:14+00:00"
+    },
+    {
+      "title": "An off-the-shelf cancer vaccine extended survival in leukemia patients",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Patients with acute myeloid leukemia (AML) who received a cancer vaccine called galinpepimut-S lived a median of 24 months, compared with 14.7 months for those on other available treatments, according to phase 3 results announced by its developer, SELLAS Life…",
+      "link": "https://www.optimistdaily.com/2026/12/an-off-the-shelf-cancer-vaccine-extended-survival-in-leukemia-patients/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/doctor-preparing-vaccine-placed-sterile-Depositphotos_465859604_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-04T00:00:14+00:00"
+    },
     {
       "title": "New permitting reform law could boost geothermal power plants",
       "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country.",
@@ -3196,54 +3244,6 @@
       "image_url": "https://www.optimistdaily.com/wp-content/uploads/cat-food-in-scoop-on-Depositphotos_96912150_S.jpg",
       "source": "The Optimist Daily",
       "published": "2026-10-26T00:00:28+00:00"
-    },
-    {
-      "title": "Age-by-age Halloween tips from a board-certified pediatrician",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Halloween might be the one night a year when the whole family ends up outside together, moving through the neighborhood in the dark.",
-      "link": "https://www.optimistdaily.com/2026/10/age-by-age-halloween-tips-from-a-board-certified-pediatrician/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/smiling-young-woman-taking-selfie-Depositphotos_313589982_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-26T00:00:11+00:00"
-    },
-    {
-      "title": "LIVE Webcam Brings You Inside Cheetah Den With 5 Tiny Cubs Tended By Mom (The Meows are Mesmerizing)",
-      "summary": "On October 5, a cheetah named Zura gave birth to five adorable cubs at the Smithsonian’s Conservation Institute in Virginia—and you can spy on them night and day.",
-      "link": "https://www.goodnewsnetwork.org/live-smithsonian-webcam-for-cheetah-den-and-5-cubs/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Cheetah-Cam-screenshot-via-Smithsonian-Conservation-Biology-Institute-.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-25T21:51:15+00:00"
-    },
-    {
-      "title": "53 Orangutans Rescued from Fires in Borneo, With Many Rewilded to Forest Preserves Across the Island",
-      "summary": "Forest and peatland wildfires continue to burn across the island of Borneo, endangering the air quality for both humans and wildlife—and torching the food supply for critically endangered orangutans.",
-      "link": "https://www.goodnewsnetwork.org/53-orangutans-rescued-from-fires-in-borneo/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Dr-Karmele-Llano-Sanchez-rescues-baby-orangutan-Credit-YIARI-BKSDA-and-International-Animal-Rescue-RELEASED.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-25T18:06:02+00:00"
-    },
-    {
-      "title": "Flood Worries? Tape Can Block 99% of Water Compared to Expensive Sandbags That Break Your Back",
-      "summary": "Homes at risk of flooding could be better protected in an emergency using widely available and affordable tape rather than traditional sandbags, shows new research from the UK’s University of Hull.",
-      "link": "https://www.goodnewsnetwork.org/tape-can-block-99-of-water-compared-to-expensive-sandbags/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2023/07/Vermont-Montpelier-Flood-submitted-Credit-to-Bob-Fitch.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-25T16:05:34+00:00"
-    },
-    {
-      "title": "A Chance Meeting in a Chinese Restaurant Saved a Man’s Life – As Everything Happens for a Reason",
-      "summary": "Everything happens for a reason. Every small choice can create lasting change—and even save a life. That’s what David Couture was reminiscing about, recently, when he shared with GNN a miraculous story from more than a decade ago.",
-      "link": "https://www.goodnewsnetwork.org/chance-meeting-in-chinese-restaurant-saved-a-life/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Chinese-Restaurant-by-Don-W-2011-fair-use.jpeg",
-      "source": "Good News Network",
-      "published": "2026-10-25T13:52:48+00:00"
-    },
-    {
-      "title": "Good News in History, October 25",
-      "summary": "145 years ago, the visionary artist Pablo Picasso was born. A Spanish painter and sculptor, he had trouble getting out of bed in the morning, and usually spent the afternoon conversing and drinking with friends.",
-      "link": "https://www.goodnewsnetwork.org/events061025/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/pablo-picasso-with-painting.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-25T07:00:00+00:00"
     }
   ]
 }
