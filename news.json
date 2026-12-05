@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T12:58:18.351815+00:00",
+  "lastUpdated": "2026-12-05T06:02:09.689388+00:00",
   "sources": [
     {
       "name": "Good News Network",
@@ -45,6 +45,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "Podcast Transcript December 4th, 2026— A $40 HIV shot, sloth rope bridges and a ceiling fan trick for winter",
+      "summary": "Episode Description: Sloths can’t jump, so even a small gap in the forest canopy forces them down to the ground, where nearly all the danger waits.",
+      "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-4th-2026-a-40-hiv-shot-sloth-rope-bridges-and-a-ceiling-fan-trick-for-winter/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-15-1024x1024.png",
+      "source": "The Optimist Daily",
+      "published": "2026-12-04T16:30:18+00:00"
+    },
     {
       "title": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
       "summary": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots.",
@@ -3236,14 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/10/Erie-Canal-Drawing-1836-pubdomain.jpg",
       "source": "Good News Network",
       "published": "2026-10-26T07:00:00+00:00"
-    },
-    {
-      "title": "NYC food pantries are now stocking pet food for struggling households",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM If you’ve ever moved a bit of food off your own plate just so your dog could eat, too, then you know the feeling this program is trying to address.",
-      "link": "https://www.optimistdaily.com/2026/10/nyc-food-pantries-are-now-stocking-pet-food-for-struggling-households/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/cat-food-in-scoop-on-Depositphotos_96912150_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-26T00:00:28+00:00"
     }
   ]
 }
