@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-05T06:02:09.689388+00:00",
+  "lastUpdated": "2026-12-06T05:51:15.332491+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 205
+      "count": 204
     },
     {
       "name": "Positive News",
@@ -41,10 +41,26 @@
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 30
+      "count": 31
     }
   ],
   "articles": [
+    {
+      "title": "Transmission lines are the big winner of new permitting reform bill",
+      "summary": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields.",
+      "link": "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/12/trump-at-baaja-signing.jpg?quality=75&strip=all&w=768",
+      "source": "Grist",
+      "published": "2026-12-05T14:00:00+00:00"
+    },
+    {
+      "title": "Not Even Trump Can Stop the Tidal Wave of Solar Energy",
+      "summary": "\"You don't have to get the sun and wind through the Strait of Hormuz.\"",
+      "link": "https://futurism.com/science-energy/donald-trump-solar-energy-record-infrastructure-installation",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/trump-stop-tidal-wave-solar-energy.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-05T12:51:00+00:00"
+    },
     {
       "title": "Podcast Transcript December 4th, 2026— A $40 HIV shot, sloth rope bridges and a ceiling fan trick for winter",
       "summary": "Episode Description: Sloths can’t jump, so even a small gap in the forest canopy forces them down to the ground, where nearly all the danger waits.",
@@ -3228,22 +3244,6 @@
       "image_url": "https://grist.org/wp-content/uploads/2025/01/Rikki-Held.jpg?quality=75&strip=all&w=768",
       "source": "Grist",
       "published": "2026-10-26T08:15:00+00:00"
-    },
-    {
-      "title": "California has a plan for El Niño’s torrential rain: Save it for later",
-      "summary": "Something ominous just hit California: rain . The life-giving water that normally hydrates people and crops is bringing an aura of dread this autumn, thanks to the strongest El Niño ever recorded .",
-      "link": "https://grist.org/solutions/california-has-a-plan-for-el-ninos-torrential-rain-save-it-for-later/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/10/GettyImages-1612704466.jpeg",
-      "source": "Grist",
-      "published": "2026-10-26T08:00:00+00:00"
-    },
-    {
-      "title": "Good News in History, October 26",
-      "summary": "201 years ago today, the Erie Canal opened a passageway from New York to the Great Lakes. The canal was built to create a navigable water route from the Atlantic Ocean to the Midwestern US and took 8 years to construct the 36 locks which overcame a total elevation differential of about 565 feet…",
-      "link": "https://www.goodnewsnetwork.org/events061026/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/10/Erie-Canal-Drawing-1836-pubdomain.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-26T07:00:00+00:00"
     }
   ]
 }
