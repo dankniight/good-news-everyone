@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-12-09T09:42:21.119959+00:00",
+  "lastUpdated": "2026-12-10T13:01:50.238960+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 209
+      "count": 212
     },
     {
       "name": "Positive News",
       "site": "https://www.positive.news",
       "color": "#E0A21B",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 26
+      "count": 25
     },
     {
       "name": "The Optimist Daily",
@@ -41,10 +41,90 @@
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 30
+      "count": 29
     }
   ],
   "articles": [
+    {
+      "title": "Connectivity: The hidden ingredient in energy storage success",
+      "summary": "Andy Bowman heard plenty of skepticism when he founded Jupiter Power as a stand-alone utility-scale grid storage developer in 2017.",
+      "link": "https://www.canarymedia.com/articles/sponsored/connectivity-the-hidden-ingredient-in-energy-storage-success",
+      "image_url": "https://img.canarymedia.com/content/uploads/ATT-sponsored-Article-Banner-image.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5ec015ec22e31384bb53360ccb6cb1ce",
+      "source": "Canary Media",
+      "published": "2026-12-10T08:30:00+00:00"
+    },
+    {
+      "title": "Good News in History, December 10",
+      "summary": "64 years ago today, Lawrence of Arabia, the great film on the life of T. E. Lawrence, debuted at the Odeon Leicester Square.",
+      "link": "https://www.goodnewsnetwork.org/events061210/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Lawrence-of-Arabia-2.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "5 small habits that keep holiday stress in check",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The holidays have an odd way of upending the very habits that keep us steady the rest of the year.",
+      "link": "https://www.optimistdaily.com/2026/12/5-small-habits-that-keep-holiday-stress-in-check/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/young-man-sits-table-warm-Depositphotos_757732038_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-10T00:00:48+00:00"
+    },
+    {
+      "title": "Why Bristol is turning rooftops, streets and harbors into wetlands",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Cities have spent the better part of two centuries trying to get rid of rain.",
+      "link": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/bristol-Depositphotos_4464312_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-10T00:00:17+00:00"
+    },
+    {
+      "title": "14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe",
+      "summary": "14-year-old Masimba Nathan Masenda has spent two years raising chickens and selling the eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+      "link": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/chicken-coop-23441280253648vsmi-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-09T19:34:53+00:00"
+    },
+    {
+      "title": "Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024",
+      "summary": "A man has once again plunged into a canal to save people from drowning, rescuing a mother and daughter from a submerged car in the very same waters where he had saved 2 other young men in 2024.",
+      "link": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/canal-ditch-irrigation-credit-unsplash.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-09T16:30:02+00:00"
+    },
+    {
+      "title": "What We’re Reading: Can We End Factory Farming?",
+      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here.",
+      "link": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2024/03/NEW-YORK-TIMES-LOGO.png",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-09T14:50:35+00:00"
+    },
+    {
+      "title": "Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him",
+      "summary": "Jelly Roll has donated half a million dollars to St. Jude Children’s Research Hospital and dedicated the gift to Faith, a 17-year-old who has spent nine months there being treated for Ewing sarcoma, a rare bone cancer.⁠ The country star met Faith in 2025 at the Country Radio Seminar in Nashville…",
+      "link": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/workspaceartifactsimagine_images4c35cfb2-e8d1-4524-b122-6100eec0-2-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-09T14:08:35+00:00"
+    },
+    {
+      "title": "Most Spectacular Meteor Shower of the Year to Peak This Weekend–See 120 Shooting Stars per Hour",
+      "summary": "One of the most spectacular meteor showers of the year is going to peak this weekend on the nights of December 13th and 14th.",
+      "link": "https://www.goodnewsnetwork.org/most-spectacular-meteor-shower-of-the-year-to-peak-this-weekend-see-120-shooting-stars-per-hour/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2017/08/GeminidMeteorShower2012_JeffDai-NASA.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-09T14:00:52+00:00"
+    },
+    {
+      "title": "Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year",
+      "summary": "Emory University Hospital’s Transplant Center has become the first in US history to perform 1,000 successful organ transplants in a single year.",
+      "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-09T12:30:04+00:00"
+    },
     {
       "title": "Duke Energy set to build battery bigger than its entire storage fleet",
       "summary": "Grid batteries are transforming the U.S. power sector and growing faster than even their most enthusiastic boosters had hoped .",
@@ -52,6 +132,14 @@
       "image_url": "https://img.canarymedia.com/content/uploads/Allen-1-BESS-12.30.25.JPG?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=28f900f32c1eaebcdebf2faf2a7d00e5",
       "source": "Canary Media",
       "published": "2026-12-09T08:30:00+00:00"
+    },
+    {
+      "title": "Good News in History, December 9",
+      "summary": "61 years ago today, A Charlie Brown Christmas premiered on American television. The first animated special based on the Peanuts comic strip by Charles Schulz, it was produced on a small budget in six months, using all child actors.",
+      "link": "https://www.goodnewsnetwork.org/events061209/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/Peanuts-Charlie-Brown-Christmas-scenes.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-09T08:00:00+00:00"
     },
     {
       "title": "Jennifer Barreto is the first mother to win Miss Universe",
@@ -70,12 +158,52 @@
       "published": "2026-12-09T00:00:18+00:00"
     },
     {
+      "title": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+      "summary": "A remarkable 193,664 acorns have been collected across the southern Appalachians to help restore native oak woodlands destroyed during 2024’s Hurricane Helene.",
+      "link": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Volunteers-gather-acorns-with-mechanical-rolling-harvesters-credit-US-Forest-Service.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-08T19:30:55+00:00"
+    },
+    {
       "title": "AI Labs Have Reportedly Made a Breakthrough That Threatens Today’s Encryption, Not Just Far-Off Quantum Standards",
       "summary": "AI models could pose a far more immediate threat than quantum computers.",
       "link": "https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption",
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/ai-labs-breakthrough-threatens-todays-encryption.jpg?quality=85&w=2048",
       "source": "Futurism",
       "published": "2026-12-08T18:53:30+00:00"
+    },
+    {
+      "title": "Celebrity Designer for Bravo Stars, Taylor Swift, Beyoncé Steps in After Viral Couple Loses Engagement Ring",
+      "summary": "A picture-perfect sunset proposal turned into what the groom-to-be later called “our perfect disaster” when a powerful El Niño-fueled wave swept the 4-carat diamond engagement ring into the Pacific.",
+      "link": "https://www.goodnewsnetwork.org/celebrity-jeweler-replaces-lost-engagement-ring/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-9.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-08T17:19:16+00:00"
+    },
+    {
+      "title": "After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries",
+      "summary": "Oklahoma City police officers went grocery shopping for a family in need after a child called 911 saying she was hungry.",
+      "link": "https://www.goodnewsnetwork.org/244522-2/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-OKCPD.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-08T16:30:17+00:00"
+    },
+    {
+      "title": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
+      "summary": "Stretching across Africa along the southern edge of the Sahara, the Sahel region has long been synonymous with drought, famine, and advancing desert sands.",
+      "link": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-©-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-08T14:00:29+00:00"
+    },
+    {
+      "title": "Local Farmers Volunteer to Harvest Firefighter’s Barley After He Was Injured Battling Crop Fires",
+      "summary": "An incredible story of kindness and community comes now from Australia, where dozens of farmers have volunteered to pull in the barley belonging to a firefighter who was injured battling blazes in his hometown.",
+      "link": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-Phil-Down-e1796715123311.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-08T12:30:08+00:00"
     },
     {
       "title": "The fight over America’s roadless forests goes beyond the trees themselves",
@@ -3116,134 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Marilyn-Hampton-when-she-graduated-high-school-credit-family-photo.jpg",
       "source": "Good News Network",
       "published": "2026-10-30T15:30:55+00:00"
-    },
-    {
-      "title": "A Farmer Didn’t Know His Cell Number Was on an Exam Question, Now Uses the Calls He Gets as Opportunities to Inspire",
-      "summary": "A young student has been accepted into a prestigious university thanks in part to an unusual source of inspiration: a strawberry farmer he met because of a question on an English exam.",
-      "link": "https://www.goodnewsnetwork.org/a-farmer-didnt-know-his-cell-number-was-on-an-exam-question-now-uses-the-calls-he-gets-as-opportunities-to-inspire/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Left-Mr.-He-and-Mr.-Wang-shake-hands-6-years-after-meeting-through-an-English-exam-question-credit-retrieved-from-social-media-Douyin.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-30T13:00:13+00:00"
-    },
-    {
-      "title": "In Lieu of Flowers or Tributes, Patrick Stewart’s Family Suggests a Donation to Alzheimer’s Research",
-      "summary": "Legendary actor Sir Patrick Stewart passed away yesterday at the age of 86 following a brief struggle with Alzheimer’s disease and Lewy Body Dementia.",
-      "link": "https://www.goodnewsnetwork.org/in-lieu-of-flowers-or-tributes-patrick-stewarts-family-suggests-a-donation-to-alzheimers-research/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Patrick-Stewart-in-1999-credit-John-Mathew-Smith-CC-2.0.-via-Flickr.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-30T11:30:01+00:00"
-    },
-    {
-      "title": "Truth, Elections and the Questionable History of the Club Sandwich",
-      "summary": "In the early-ish days of Wikipedia, my college friends and I had an ongoing contest to see who could introduce a lie into an entry that would stick the longest.",
-      "link": "https://reasonstobecheerful.world/truth-elections-and-the-questionable-history-of-the-club-sandwich/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2022/09/memb-banner-mob.jpg",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-10-30T08:00:30+00:00"
-    },
-    {
-      "title": "Good News in History, October 30",
-      "summary": "53 years ago today, the Bosporus Bridge was completed, linking mainland Europe with Anatolia over the Bosporus Straits for the first time.",
-      "link": "https://www.goodnewsnetwork.org/events061030/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/10/Bosphorus-Bridge-Istanbul-1973-e1667028468403.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-30T07:00:00+00:00"
-    },
-    {
-      "title": "What went right this week: renewed hope for the Brazilian Amazon, plus more",
-      "summary": "There was renewed hope for the Amazon, a skin cancer vaccine showed promise, and a nicotine loophole was closed in the UK, plus more",
-      "link": "https://www.positive.news/society/good-news-stories-from-week-44-of-2026/",
-      "image_url": "https://www.positive.news/wp-content/uploads/2026/10/iStock-495829576.jpg",
-      "source": "Positive News",
-      "published": "2026-10-30T05:00:13+00:00"
-    },
-    {
-      "title": "How EV fleets are shielding Europe from oil price volatility",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A new analysis by energy think tank Ember finds that six European countries collectively avoided close to $2.2 billion (approximately €2 billion) in oil import costs between March and August 2026.",
-      "link": "https://www.optimistdaily.com/2026/10/how-ev-fleets-are-shielding-europe-from-oil-price-volatility/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/electric-vehicle-charging-station-convenient-Depositphotos_437547032_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-30T00:00:47+00:00"
-    },
-    {
-      "title": "The 7 best vegetables to plant if you want to offset rising grocery costs",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Not every vegetable belongs in a backyard garden. Some take up space, demand attention, and still cost more to grow than to buy once you factor in seeds, soil, and the time it takes.",
-      "link": "https://www.optimistdaily.com/2026/10/the-7-best-vegetables-to-plant-if-you-want-to-offset-rising-grocery-costs/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/vibrant-asparagus-spears-emerging-rich-Depositphotos_806772814_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-10-30T00:00:11+00:00"
-    },
-    {
-      "title": "‘Panther Pat’ Shines a Light on the Nearly Forgotten First Woman to Play Pro Football",
-      "summary": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy.",
-      "link": "https://www.goodnewsnetwork.org/panther-pat-shines-a-light-on-the-nearly-forgotten-first-woman-to-play-pro-football/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/CELEB-POST-PP-27-x-40-OFFICIAL-POSTER-e1793294882546.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-29T19:07:07+00:00"
-    },
-    {
-      "title": "JoyDrops: Short Films Big on Inspiration and Bigger Awards Aspirations",
-      "summary": "JoyDrops: Short Films With Big Hearts and Even Bigger Ambitions Good News Network and Switchboard Magazine have joined forces on JoyDrops, a curated slate of awards-season documentary short films that offer positive perspectives, made by artisan filmmakers that have already racked up numerous…",
-      "link": "https://www.goodnewsnetwork.org/joydrops-short-films-big-on-inspiration-and-bigger-awards-aspirations/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Screenshot-2026-10-29-at-2.59.16-PM.png",
-      "source": "Good News Network",
-      "published": "2026-10-29T19:06:13+00:00"
-    },
-    {
-      "title": "Disabled Veteran Receives Donated Car Beautifully Refurbished by Auto Collision Students",
-      "summary": "After spending years without wheels but with no shortage of errands, a Minneapolis veteran recently received a transformational gift.",
-      "link": "https://www.goodnewsnetwork.org/disabled-veteran-receives-donated-car-beautifully-refurbished-by-auto-collision-students/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/4cafc2d5-67da-40f6-a326-76e7548bf9ad.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-29T18:30:19+00:00"
-    },
-    {
-      "title": "Google Starved Out Publishers With AI Search. Now, Its Pivot Is Blowing Up in Its Face.",
-      "summary": "Its AI Mode isn't the cash cow it hoped it would be.",
-      "link": "https://futurism.com/artificial-intelligence/google-starved-out-publishers-ai-mode-revenue",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/10/google-starved-out-publishers-ai-mode-revenue.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-10-29T17:09:03+00:00"
-    },
-    {
-      "title": "California’s long road to make EV charging more reliable",
-      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it every Thursday via Substack.",
-      "link": "https://www.canarymedia.com/articles/ev-charging/california-ev-charging-reliable",
-      "image_url": "https://img.canarymedia.com/content/uploads/CW-EVchargers-16.9.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=dce0d278a5099f7ced57c9d815b3843f",
-      "source": "Canary Media",
-      "published": "2026-10-29T17:00:00+00:00"
-    },
-    {
-      "title": "Birdwatching Rewires the Brain and Slows Cognitive Decline",
-      "summary": "A famous poet once wrote that hope is a thing with feathers. Well, new research may suggest that healthy aging is too.",
-      "link": "https://www.goodnewsnetwork.org/birdwatching-rewires-the-brain-and-slows-cognitive-decline/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/birdwatching-birding-birder-credit-Curated-Lifestyle.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-29T15:30:03+00:00"
-    },
-    {
-      "title": "Romans Made Color-Changing Glass–and We’ve Just Replicated After 1,600 Years",
-      "summary": "The Romans were incredible materials scientists, having famously invented self-healing concrete that allowed their structures to stand for millennia.",
-      "link": "https://www.goodnewsnetwork.org/romans-made-color-changing-glass-and-weve-just-replicated-after-1600-years/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/The-Lycurgus-Cup-located-in-the-British-Museum-credits-left-Johnbod-CC-3.0.-SA-right-Chappsnet-4.0.-BY.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-29T12:46:36+00:00"
-    },
-    {
-      "title": "Bereaved Parents Ask Court to Consider ‘Lightest Possible Sentence’ for Driver Who Killed Their Son",
-      "summary": "“If the court is able to consider it, we respectfully request that she receive the lightest possible sentence.",
-      "link": "https://www.goodnewsnetwork.org/bereaved-parents-ask-court-to-consider-lightest-possible-sentence-for-driver-who-killed-their-son/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/The-late-4-year-old-Osal-Pokhrel-credit-supplied-to-ABC-Au.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-29T11:00:58+00:00"
-    },
-    {
-      "title": "The Student Exchange Program That Never Leaves the U.S.",
-      "summary": "In 1991, Saskia Sassen published The Global City in which she asserted that London had more in common with New York and Tokyo than it did with other parts of the U.K.",
-      "link": "https://reasonstobecheerful.world/america-student-exchange-program-empathy/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/IMG_0449-1024x768.jpg",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-10-29T08:00:15+00:00"
     }
   ]
 }
