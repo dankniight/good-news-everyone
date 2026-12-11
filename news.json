@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-10T13:01:50.238960+00:00",
+  "lastUpdated": "2026-12-11T13:43:14.219980+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 212
+      "count": 208
     },
     {
       "name": "Positive News",
@@ -17,13 +17,13 @@
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 25
+      "count": 27
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 61
+      "count": 62
     },
     {
       "name": "Grist",
@@ -35,7 +35,7 @@
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Futurism",
@@ -45,6 +45,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "EVs are winning in Europe, thanks to high gas prices",
+      "summary": "See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe.",
+      "link": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+      "image_url": "https://img.canarymedia.com/content/uploads/EVs-in-Eu-cOTW-1211.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=cc22d8da6a717864f5d118b8abe81a11",
+      "source": "Canary Media",
+      "published": "2026-12-11T08:30:00+00:00"
+    },
+    {
+      "title": "How Himalayan Homes Stay Toasty Without Heaters",
+      "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money.",
+      "link": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/The-southern-wall-of-a-PSH-building-Ray-is-building-Pic-courtesy-Shubham-Ray.jpeg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-11T08:00:28+00:00"
+    },
+    {
+      "title": "470 votes to zero: Mexico passes its first national animal welfare law",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Mexico’s Chamber of Deputies voted 470 to zero, with two abstentions, on November 18 to pass the country’s first national animal welfare law.",
+      "link": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-grey-piglet-standing-Depositphotos_221396858_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-11T00:00:39+00:00"
+    },
+    {
+      "title": "Central heating is hard on houseplants. Here’s how to help them through",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Crispy, dried-out houseplants usually creep up on you. The radiators click on for the season, the house finally feels cozy again, and a week or two later you notice your favorite fern looking a little sad.",
+      "link": "https://www.optimistdaily.com/2026/12/central-heating-is-hard-on-houseplants-heres-how-to-help-them-through/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/bright-winter-garden-large-panoramic-Depositphotos_781627640_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-11T00:00:13+00:00"
+    },
+    {
+      "title": "Republicans go after California’s clean ports rules",
+      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack.",
+      "link": "https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules",
+      "image_url": "https://img.canarymedia.com/content/uploads/16-x-9.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c2fc26e6177654618539b2c68417aed8",
+      "source": "Canary Media",
+      "published": "2026-12-10T17:00:00+00:00"
+    },
+    {
+      "title": "Montana’s Speedy New Path to In-Demand Jobs",
+      "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped.",
+      "link": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/HE-montana-workforce-training-1-1.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-10T15:53:44+00:00"
+    },
     {
       "title": "Connectivity: The hidden ingredient in energy storage success",
       "summary": "Andy Bowman heard plenty of skepticism when he founded Jupiter Power as a stand-alone utility-scale grid storage developer in 2017.",
@@ -3196,54 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Seniors-working-out-w-weights-in-gym-by-ExtraCare-Charitable-Trust-via-SWNS.jpeg",
       "source": "Good News Network",
       "published": "2026-10-31T13:21:50+00:00"
-    },
-    {
-      "title": "Your Halloween Horoscope Advice: ‘Free Will Astrology’ by Rob Brezsny",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
-      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-10-31-2026/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Freewill-Astrology-horoscope-logo-Halloween.jpeg",
-      "source": "Good News Network",
-      "published": "2026-10-31T10:00:12+00:00"
-    },
-    {
-      "title": "Good News in History, October 31",
-      "summary": "On this day, 76 years ago, the British-Iraqi architect Zaha Hadid was born. Described as the “Queen of Curves,” who “liberated architectural geometry, giving it a whole new expressive identity,” Hadid was knighted by Queen Elizabeth II for her contributions to world architecture.",
-      "link": "https://www.goodnewsnetwork.org/events061031/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/10/492px-Zaha_Hadid_in_Heydar_Aliyev_Cultural_center_in_Baku_nov_2013-Copy.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-31T07:00:00+00:00"
-    },
-    {
-      "title": "Best Spud Harvest in a Decade Clears the Gloom of Crops Failing from Scorching Summer",
-      "summary": "Amid a summer of crop failures, a spud-tacular potato harvest in Japan showed that banner years are still in the almanac even as climate uncertainty continues to make farming more challenging.",
-      "link": "https://www.goodnewsnetwork.org/best-spud-harvest-in-a-decade-clears-the-gloom-of-crops-failing-from-scorching-summer/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/potato-unsplash.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-30T18:30:53+00:00"
-    },
-    {
-      "title": "Podcast Transcript October 30th, 2026— Kenya’s wildlife deal, Halloween tips across the ages, and EV energy security",
-      "summary": "Episode Description: A teenager built a supply distribution network where families request what they need without filling out any forms or declaring themselves as someone in need.",
-      "link": "https://www.optimistdaily.com/2026/10/podcast-transcript-october-23rd-2026-kenyas-wildlife-deal-halloween-tips-across-the-ages-and-ev-energy-security/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-13-1024x1024.png",
-      "source": "The Optimist Daily",
-      "published": "2026-10-30T16:30:08+00:00"
-    },
-    {
-      "title": "5 ballot proposals that could drive or derail clean energy",
-      "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. The midterm elections are upon us.",
-      "link": "https://www.canarymedia.com/articles/politics/ballot-proposals-clean-energy",
-      "image_url": "https://img.canarymedia.com/content/uploads/GettyImages-2301317478.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=65b96fc0f3d4d79b8cfa7f25f0dc6c01",
-      "source": "Canary Media",
-      "published": "2026-10-30T15:52:00+00:00"
-    },
-    {
-      "title": "New Texas School Is Named For Longtime Janitor ‘Miss Marilyn’ (Watch Her Reaction)",
-      "summary": "Unlike beauty, honor manifests in the eye of the honored. And though it isn’t a Super Bowl ring or an Academy Award, for one career custodian at a Texas school district, the honor she lately received is greater than anything she had ever imagined.",
-      "link": "https://www.goodnewsnetwork.org/new-texas-school-is-named-for-longtime-janitor-miss-marilyn-watch-her-reaction/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Marilyn-Hampton-when-she-graduated-high-school-credit-family-photo.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-30T15:30:55+00:00"
     }
   ]
 }
