@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-11T13:43:14.219980+00:00",
+  "lastUpdated": "2026-12-12T13:42:26.895228+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 208
+      "count": 206
     },
     {
       "name": "Positive News",
@@ -23,7 +23,7 @@
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 62
+      "count": 63
     },
     {
       "name": "Grist",
@@ -35,7 +35,7 @@
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Futurism",
@@ -45,6 +45,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Data Centers Are So Bad for the Environment You Can See Their Pollution From Orbit",
+      "summary": "\"The power generation of Colossus is very high.\"",
+      "link": "https://futurism.com/science-energy/data-centers-air-pollution-satellite-orbit-mit",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/data-centers-bad-pollution-orbit.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-11T22:05:09+00:00"
+    },
+    {
+      "title": "Residential solar is down in the US, but a rebound could be coming",
+      "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S.",
+      "link": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+      "image_url": "https://img.canarymedia.com/content/uploads/GettyImages-2240973413_2026-12-11-171234_kuqg.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5fbe7da13917985637d471221fded4bc",
+      "source": "Canary Media",
+      "published": "2026-12-11T17:19:00+00:00"
+    },
+    {
+      "title": "Podcast Transcript December 11th, 2026— Miss Universe’s first mom, Bristol’s wetlands and more good news",
+      "summary": "Episode Description: Until 2023, mothers weren’t even allowed to enter Miss Universe. This year a married mom took the crown while her seven-year-old cheered backstage.",
+      "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-11th-2026-miss-universes-first-mom-bristols-wetlands-and-more-good-news/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-15-1024x1024.png",
+      "source": "The Optimist Daily",
+      "published": "2026-12-11T16:30:31+00:00"
+    },
     {
       "title": "EVs are winning in Europe, thanks to high gas prices",
       "summary": "See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe.",
@@ -3220,30 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Bus-stop-kindness-Courtesy-of-TikTok-Teacher-and-Traveler.jpg",
       "source": "Good News Network",
       "published": "2026-10-31T18:10:43+00:00"
-    },
-    {
-      "title": "Sam Altman to Infuriated Mathematicians: The Math Slop Won’t Stop",
-      "summary": "Sorry, not sorry.",
-      "link": "https://futurism.com/artificial-intelligence/sam-altman-mathematicians-math-slop",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/10/sam-altman-mathematicians-math-slop.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-10-31T17:51:00+00:00"
-    },
-    {
-      "title": "B-Vitamin Supplement Can Treat Psoriasis, a Skin Condition with No Cure",
-      "summary": "New research suggests a common skin disease with no cure could be treated with nutritional supplements. The B vitamin derivative showed “encouraging” results for reducing psoriasis symptoms in studies with both humans and mice.",
-      "link": "https://www.goodnewsnetwork.org/b-vitamin-supplement-can-treat-psoriasis/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Skin-psoriasis-before-after-by-2026-Cao-at-State-Key-Laboratory-of-Biomedical-Analysis-via-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-10-31T15:22:53+00:00"
-    },
-    {
-      "title": "Retirees Who Lost Spouses Fall in Love Again at 88, After Meeting in the Gym",
-      "summary": "A pair of retirees who both lost their partners have fallen in love again at age 88—after meeting among the barbells at the gym.",
-      "link": "https://www.goodnewsnetwork.org/retirees-who-lost-spouses-fall-in-love-again-at-88-meeting-in-gym/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Seniors-working-out-w-weights-in-gym-by-ExtraCare-Charitable-Trust-via-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-10-31T13:21:50+00:00"
     }
   ]
 }
