@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-12T13:42:26.895228+00:00",
+  "lastUpdated": "2026-12-13T11:43:43.811214+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 206
+      "count": 203
     },
     {
       "name": "Positive News",
@@ -29,7 +29,7 @@
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Canary Media",
@@ -41,10 +41,34 @@
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 29
+      "count": 31
     }
   ],
   "articles": [
+    {
+      "title": "OpenAI Comes Clean About Its Water Usage",
+      "summary": "It's in full flow.",
+      "link": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/openai-clean-water-usage.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-12T18:50:00+00:00"
+    },
+    {
+      "title": "Crops Are Failing as the Climate Crisis Intensifies",
+      "summary": "\"The worry for all of us is what happens if next summer is like this year and the year after.\"",
+      "link": "https://futurism.com/science-energy/crops-failing-climate-crisis-low-yields",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/crops-failing-climate-crisis.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-12T17:52:00+00:00"
+    },
+    {
+      "title": "Dow quietly dumped a record amount of likely cancer-causing toxin into the Mississippi River",
+      "summary": "Update : Louisiana’s health department and a local water agency committed to testing the region’s drinking water shortly after this story published.",
+      "link": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/12/Infographic_Drinking_Water_Miles.png",
+      "source": "Grist",
+      "published": "2026-12-12T14:00:00+00:00"
+    },
     {
       "title": "Data Centers Are So Bad for the Environment You Can See Their Pollution From Orbit",
       "summary": "\"The power generation of Colossus is very high.\"",
@@ -3220,30 +3244,6 @@
       "image_url": "https://grist.org/wp-content/uploads/2024/04/Tohono-Oodham-Eliseu-Cavalcante-1-1-min.jpg?quality=75&strip=all&w=768",
       "source": "Grist",
       "published": "2026-11-01T14:00:00+00:00"
-    },
-    {
-      "title": "Hero Support Dog Saves Husband’s Life After Alerting Deaf Owner to His Deadly Midnight Fall Down Stairs",
-      "summary": "A deaf woman says her support dog saved her husband’s life after he fell down the stairs—by waking her from a dead sleep to insist something was wrong.",
-      "link": "https://www.goodnewsnetwork.org/hero-support-dog-saves-husbands-life-after-alerting-deaf-owner-to-deadly-fall/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Gary-with-Support-Dog-named-Storm-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-01T12:55:07+00:00"
-    },
-    {
-      "title": "Good News in History, November 1",
-      "summary": "69 years ago today, the Mackinac Bridge opened to connect the Upper and Lower peninsulas of Michigan over the Straits of Mackinac.",
-      "link": "https://www.goodnewsnetwork.org/events061101/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Mackinac-Bridge-credit-WMrapids-CC-0.0.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-01T08:00:00+00:00"
-    },
-    {
-      "title": "Girl Sitting in Dirt at Bus Stop Gets Surprise Bench From Homeowner–Camera Catches her Jig (WATCH)",
-      "summary": "Florida teachers Maren and David Douglass went viral for some heartwarming acts of kindness shown to a young schoolgirl whose bus stop was assigned to the end of their driveway.",
-      "link": "https://www.goodnewsnetwork.org/girl-sitting-in-dirt-at-bus-stop-gets-surprise-bench-from-couple/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Bus-stop-kindness-Courtesy-of-TikTok-Teacher-and-Traveler.jpg",
-      "source": "Good News Network",
-      "published": "2026-10-31T18:10:43+00:00"
     }
   ]
 }
