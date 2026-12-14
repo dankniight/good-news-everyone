@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-13T11:43:43.811214+00:00",
+  "lastUpdated": "2026-12-14T12:29:24.832031+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 203
+      "count": 200
     },
     {
       "name": "Positive News",
@@ -17,7 +17,7 @@
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 27
+      "count": 28
     },
     {
       "name": "The Optimist Daily",
@@ -35,16 +35,72 @@
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 31
+      "count": 32
     }
   ],
   "articles": [
+    {
+      "title": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
+      "summary": "This article originally appeared on Inside Climate News , a nonprofit, non-partisan news organization that covers climate, energy, and the environment.",
+      "link": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
+      "image_url": "https://img.canarymedia.com/content/uploads/GettyImages-1534871277-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=0eb104282949efcc9d1b73ae09a69780",
+      "source": "Canary Media",
+      "published": "2026-12-14T08:30:00+00:00"
+    },
+    {
+      "title": "Why Teachers Are Bringing Food Into Classrooms",
+      "summary": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time.",
+      "link": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/chef-trillis-visit-3-scaled.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-14T08:00:38+00:00"
+    },
+    {
+      "title": "Boxers or briefs? What urologists want you to know before gifting",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM There’s a particular kind of holiday gift that never makes anyone gasp but always gets used.",
+      "link": "https://www.optimistdaily.com/2026/12/boxers-or-briefs-what-urologists-want-you-to-know-before-gifting/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/new-year-is-coming-present-Depositphotos_321038858_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-14T00:00:34+00:00"
+    },
+    {
+      "title": "Australia passes a sweeping online safety law",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Australia has moved the burden of online safety off users and onto the companies that build the platforms.",
+      "link": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/brunette-teen-looking-smart-phone-Depositphotos_784233762_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-14T00:00:32+00:00"
+    },
+    {
+      "title": "Robots Won’t Be Able to Destroy Humankind If We Can Simply Grab a Chunk of Them and Eat It as a Delicious Snack",
+      "summary": "Looks like clankers are on the menu, boys.",
+      "link": "https://futurism.com/robots-and-machines/edible-robot-humans-eat",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/edible-robot-humans-eat.png?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-13T18:50:00+00:00"
+    },
+    {
+      "title": "“Buying a Fire Extinguisher From the Arsonists”: Banks Furious at AI Companies Working to Shred Their Encryption",
+      "summary": "AI labs have a solution... for a problem they created.",
+      "link": "https://futurism.com/artificial-intelligence/banks-furious-ai-companies-shred-encryption",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/banks-furious-ai-companies-encryption.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-13T14:50:00+00:00"
+    },
+    {
+      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+      "summary": "Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10 percent since 2015 and the use of coal also rising.",
+      "link": "https://grist.org/international/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/12/November2C_California.jpeg?quality=75&strip=all&w=768",
+      "source": "Grist",
+      "published": "2026-12-13T14:00:00+00:00"
+    },
     {
       "title": "OpenAI Comes Clean About Its Water Usage",
       "summary": "It's in full flow.",
@@ -3188,62 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/11/Jersey-Joe-Walcott-in-1937.-CC-3.0.-The-Ring-Boxing-Copy.jpg",
       "source": "Good News Network",
       "published": "2026-11-02T08:00:00+00:00"
-    },
-    {
-      "title": "Islands Near Portugal Turn Off Lights to Protect Seabird Fledglings Every October – 30k Already Saved",
-      "summary": "Each autumn, during the last five nights in October, there is a blackout on Corvo island—but it’s not by accident.",
-      "link": "https://www.goodnewsnetwork.org/islands-near-portugal-turn-off-lights-to-protect-seabird-fledglings-every-oct/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Corys-shearwater-on-Wikipedia-by-Hobbyfotowiki-CC0.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-02T03:04:49+00:00"
-    },
-    {
-      "title": "California legalizes balcony solar for renters and beyond",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM California just gave apartment renters a shot at solar. Governor Gavin Newsom signed a bill legalizing plug-in solar panels, also called balcony solar, clearing the way for a technology that doesn’t require a roof you own, a contractor, or tens of thousands of…",
-      "link": "https://www.optimistdaily.com/2026/11/california-legalizes-balcony-solar-for-renters-and-beyond/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Balkonkraftwerk2-scaled-e1793582907457-1024x633.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-11-02T00:00:33+00:00"
-    },
-    {
-      "title": "Sardinian restaurants are banning phones for families at meals",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The Italian federation of pediatricians designed a box of games to help parents ask their kids how their day went.",
-      "link": "https://www.optimistdaily.com/2026/11/sardinian-restaurants-are-banning-phones-for-families-at-meals/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/family-eating-in-the-garden-Depositphotos_10848206_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-11-02T00:00:30+00:00"
-    },
-    {
-      "title": "Housing Nonprofit Funds $16.5 Million in Eviction Relief to Assist Renters",
-      "summary": "The Atlanta-based nonprofit that launched an Eviction Relief Fund during the COVID pandemic has now assisted over 5,500 families so they could stay in their apartments.",
-      "link": "https://www.goodnewsnetwork.org/housing-nonprofit-funds-16-5-million-in-eviction-relief-for-renters/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Kids-in-the-Star-C-Program-submitted-by-nonprofit.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-01T22:53:28+00:00"
-    },
-    {
-      "title": "New Data Centers in the US Set to Wipe Out 15 Years of Greenhouse Gas Reductions",
-      "summary": "\"The numbers continue to sort of boggle our minds.\"",
-      "link": "https://futurism.com/artificial-intelligence/data-centers-us-greenhouse-gas-reductions-emissions",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/10/data-centers-us-greenhouse-gas-reductions-emissions.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-11-01T16:11:00+00:00"
-    },
-    {
-      "title": "High School Fills Entire Football Field With Groceries to Replenish New Jersey Food Banks",
-      "summary": "Hundreds of New Jersey students collected over a quarter million pounds of food during the second annual 100-Yard Food Drive Challenge last week.",
-      "link": "https://www.goodnewsnetwork.org/high-school-fills-football-field-with-groceries-for-nj-food-banks/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Football-field-full-of-food-bank-donations-in-NY-Credit-Tommy-Pantaleo-for-Dermer-Dreams-submitted.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-01T15:34:01+00:00"
-    },
-    {
-      "title": "How the biggest renewable energy project in US history finally got built",
-      "summary": "When the sun goes down, the wind picks up in central New Mexico, whipping through arid canyons with a ghostly howl that for centuries, locals have likened to the wails of the folkloric ghost La Llorona.",
-      "link": "https://grist.org/solutions/how-the-biggest-renewable-energy-project-in-us-history-finally-got-built/",
-      "image_url": "https://grist.org/wp-content/uploads/2024/04/Tohono-Oodham-Eliseu-Cavalcante-1-1-min.jpg?quality=75&strip=all&w=768",
-      "source": "Grist",
-      "published": "2026-11-01T14:00:00+00:00"
     }
   ]
 }
