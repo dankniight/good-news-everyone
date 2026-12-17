@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-16T11:00:09.258731+00:00",
+  "lastUpdated": "2026-12-17T04:41:28.634850+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 212
+      "count": 214
     },
     {
       "name": "Positive News",
       "site": "https://www.positive.news",
       "color": "#E0A21B",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Reasons to be Cheerful",
@@ -29,22 +29,110 @@
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 28
+      "count": 27
     },
     {
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 36
+      "count": 35
     },
     {
       "name": "Futurism",
       "site": "https://futurism.com",
       "color": "#6E56CF",
-      "count": 31
+      "count": 32
     }
   ],
   "articles": [
+    {
+      "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Take the cost out of giving birth and more mothers survive. Lebanon and Sierra Leone, two countries a continent apart with very different health systems, have both driven maternal mortality to historic lows, and both credit the same lever: care that pregnant…",
+      "link": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/baby-foot-Depositphotos_35951993_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-17T00:00:34+00:00"
+    },
+    {
+      "title": "Fermented foods vs. probiotics: what your gut gets from each",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Maybe you can relate: you’re standing in the grocery store, a jar of kimchi in one hand, wondering whether it’s doing anything for you, while a few aisles over there’s a whole wall of probiotic capsules promising to fix your digestion, your mood and your immune…",
+      "link": "https://www.optimistdaily.com/2026/12/fermented-foods-vs-probiotics-what-your-gut-gets-from-each/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/probiotics-food-background-kimchi-beet-Depositphotos_245691060_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-17T00:00:24+00:00"
+    },
+    {
+      "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+      "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah.",
+      "link": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
+      "image_url": "https://img.canarymedia.com/content/uploads/8_ElliotRoss_261112_UT-BeaverCounty_Geothermal_618-2_2026-12-16-175706_vjxr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=0c5a06ad457afae0303bcc354185117f",
+      "source": "Canary Media",
+      "published": "2026-12-16T19:51:00+00:00"
+    },
+    {
+      "title": "AI Is Poised to Make Ordinary People, and Even Today’s Elite Earners, So Poor That They Won’t Know What Hit Them",
+      "summary": "\"That sort of dynamic pits all workers against the owners of the machines.\"",
+      "link": "https://futurism.com/artificial-intelligence/critics-ai-poverty-wealth-inequality-severe",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/critics-ai-poor-great-depression.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-16T18:55:52+00:00"
+    },
+    {
+      "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+      "summary": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada.",
+      "link": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-16T16:44:29+00:00"
+    },
+    {
+      "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+      "summary": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors.",
+      "link": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/grocery-shelf-featured-16x9-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-16T16:05:41+00:00"
+    },
+    {
+      "title": "What We’re Reading: Fog to the Rescue",
+      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here.",
+      "link": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/transitions-logo.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-16T14:47:20+00:00"
+    },
+    {
+      "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+      "summary": "Childhood food allergy rates have decreased by almost one-third in Australia following changes to infant feeding guidelines a decade ago.",
+      "link": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jess-and-her-baby-Elsie-who-has-benefited-from-the-new-infant-feeding-guidelines-credit-MCRI.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-16T14:00:25+00:00"
+    },
+    {
+      "title": "Vibe Coded App Turns Your Phone into a Hand Warmer (With a Massive Disclaimer About Permanent Damage)",
+      "summary": "This won't go wrong.",
+      "link": "https://futurism.com/artificial-intelligence/vibe-coded-app-iphone-hand-warmer",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/vibe-coded-app-phone-hand-warmer.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-16T13:46:26+00:00"
+    },
+    {
+      "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
+      "summary": "A former outback ranch teeming with endangered wildlife is set to be turned into a vast wildlife sanctuary. The conversion was made possible thanks to the largest sum of money ever donated by a UK philanthropist to an Australian conservation project, highlighting not only the importance of the…",
+      "link": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-16T12:30:31+00:00"
+    },
+    {
+      "title": "Good News in History, December 16",
+      "summary": "1,493 years ago today, Emperor Justinian I of Byzantium, did Europe’s posterity a great favor and ordered the compiling of all Roman juridical writings from the beginning of the Empire into 50 books.",
+      "link": "https://www.goodnewsnetwork.org/events061216/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/A-section-of-the-Digest-contained-in-the-Littera-Fiorentina-pub-domain.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-16T08:00:00+00:00"
+    },
     {
       "title": "Spit balls, silk-wrapped bugs and other gifts animals give each other",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Why do we give gifts at all? Every December, millions of people spend hours agonizing over the perfect present, as though the object itself carried the whole message.",
@@ -60,6 +148,22 @@
       "image_url": "https://www.optimistdaily.com/wp-content/uploads/prague-czech-republic-march-2026-Depositphotos_873030504_S.jpg",
       "source": "The Optimist Daily",
       "published": "2026-12-16T00:00:26+00:00"
+    },
+    {
+      "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+      "summary": "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking.",
+      "link": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jude-Baker-courtesy-of-Lacey-Gireath-Kevin-Godfrey-GoFundMe-.webp",
+      "source": "Good News Network",
+      "published": "2026-12-15T20:19:17+00:00"
+    },
+    {
+      "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
+      "summary": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than cause it.",
+      "link": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Low-Res_tobacco-plant-e1797343737901.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-15T19:30:52+00:00"
     },
     {
       "title": "Truth Social Stock Falling Precipitously After “Very Random” Merger With Fusion Energy Company",
@@ -3140,110 +3244,6 @@
       "image_url": "https://www.optimistdaily.com/wp-content/uploads/concept-giving-homeless-people-reach-Depositphotos_726148770_S.jpg",
       "source": "The Optimist Daily",
       "published": "2026-11-06T00:00:00+00:00"
-    },
-    {
-      "title": "Got Bad Breath? Get Free Dental Care at This Store",
-      "summary": "At a small store in Stockholm, there’s a discount if you pay with bad breath. In fact, they’ll give you everything you need: toothpaste, a toothbrush, flossers, and more all for free—provided your breath is sufficiently rancid.",
-      "link": "https://www.goodnewsnetwork.org/got-bad-breath-get-free-dental-care-at-this-store/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Breath-Boutique-credit-The-Humble-Co.-released.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-05T19:30:26+00:00"
-    },
-    {
-      "title": "How the midterms could unleash a new era for clean energy in these 3 states",
-      "summary": "When Trump was elected in both 2016 and 2024, promising to make the federal government hostile to climate action, many climate advocates insisted that state and local governments would take up the mantle of pushing for clean energy.",
-      "link": "https://grist.org/politics/midterm-elections-climate-change-trifectas-arizona-wisconsin-pennsylvania/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/11/wisconsin-data-center.jpg",
-      "source": "Grist",
-      "published": "2026-11-05T18:00:54+00:00"
-    },
-    {
-      "title": "The butterfly effect: a brighter way to make paint?",
-      "summary": "Researchers are looking to butterflies in the search for coatings without harmful, chemical-based pigments",
-      "link": "https://www.positive.news/science/the-butterfly-effect-a-brighter-way-to-make-paint/",
-      "image_url": "https://www.positive.news/wp-content/uploads/2026/11/iStock-2179406103.jpg",
-      "source": "Positive News",
-      "published": "2026-11-05T17:32:20+00:00"
-    },
-    {
-      "title": "Will PG&E’s $2B grid cutbacks derail California’s clean energy buildout?",
-      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it every Thursday via Substack.",
-      "link": "https://www.canarymedia.com/articles/utilities/pge-2b-cut-in-grid-investments",
-      "image_url": "https://img.canarymedia.com/content/uploads/CW-fire-16.9.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=cbce15497f6452a89b655380a24f53ff",
-      "source": "Canary Media",
-      "published": "2026-11-05T17:00:00+00:00"
-    },
-    {
-      "title": "400-yo Shipwreck Puzzle Finally Cracked After More Than 20 Years of Mystery",
-      "summary": "With the help of a hospital CT scanner, scientists have cracked the code to a 400-year-old padlock discovered in a treasure-laden shipwreck on a beach in Wales.",
-      "link": "https://www.goodnewsnetwork.org/400-yo-padlock-code-finally-cracked-more-than-20-years-after-being-found-in-shipwreck-treasure/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Museum-of-Wales.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-05T16:30:16+00:00"
-    },
-    {
-      "title": "The Montana Ranch Where Autistic People Are Wranglers and Guides",
-      "summary": "The staff at Erik’s Ranch & Retreats has a saying: Sheets, towels and lives changed daily. Erik’s Ranch is a guest retreat where autistic people are concierges, guides, wranglers, cooks and more.",
-      "link": "https://reasonstobecheerful.world/montana-guest-ranch-employing-autistic-people/",
-      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/10/EriksRanch-010-scaled.jpeg",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-11-05T15:35:06+00:00"
-    },
-    {
-      "title": "Seabirds See Miracle Recovery After Avian Flu Wiped Them Out",
-      "summary": "Thanks to dedicated conservation efforts, sandwich terns have reclaimed a colony England’s south coast 3 years after they were wiped out by avian flu.",
-      "link": "https://www.goodnewsnetwork.org/miracle-recovery-sees-seabirds-reclaim-former-colony-after-avian-flu-wiped-them-out/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-David-Kinchin-Smith-RSPB.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-05T12:00:52+00:00"
-    },
-    {
-      "title": "Next Week’s New Moon Is Perfect Backdrop to Blazing Tails of Taurid Meteor Shower",
-      "summary": "A meteor shower famous for its fireballs will be visible around the world next week. Though the Northern Taurid Meteor Shower doesn’t peak until 3 days later, the best chance to catch its renowned shooting stars is Monday the 9th, when the New Moon guarantees the least amount of light pollution.",
-      "link": "https://www.goodnewsnetwork.org/next-weeks-new-moon-to-highlight-the-blazing-tails-of-the-taurid-meteor-shower/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Northern-Taurid-bolide-photographed-from-Skibotn-Norway-credit-Medisilvanus-CC-4.0.-BY-SA.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-05T09:15:43+00:00"
-    },
-    {
-      "title": "Good News in History, November 5",
-      "summary": "71 years ago, the Vienna State Opera reopened having been destroyed during World War II. Few cities have contributed more to classical music than the capital of Austria, and the State Opera hall has sourced many musicians to the Vienna Philharmonic orchestra, and hosted Gustav Mahler as its…",
-      "link": "https://www.goodnewsnetwork.org/events061105/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/The-State-Opera-Vienna-from-the-rear-credit-Markus-Leupold-Lowenthal-CC-3.0.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-05T08:00:00+00:00"
-    },
-    {
-      "title": "Personalized brain therapy hits 68 percent remission for PTSD",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A newly FDA-cleared treatment for PTSD reported 68 percent remission in clinical trials.",
-      "link": "https://www.optimistdaily.com/2026/11/personalized-brain-therapy-hits-68-percent-remission-for-ptsd/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/human-brain-Depositphotos_77461184_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-11-05T00:00:30+00:00"
-    },
-    {
-      "title": "8 surprising household uses for toothpaste, from a pro cleaner",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Chances are, you’ve got a tube of toothpaste in your bathroom right now. If it’s only going on your teeth, you’re leaving a surprisingly useful cleaning tool sitting on your bathroom counter.",
-      "link": "https://www.optimistdaily.com/2026/11/8-surprising-household-uses-for-toothpaste-from-a-pro-cleaner/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/cropped-view-blurred-man-pouring-Depositphotos_512405268_S-1.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-11-05T00:00:25+00:00"
-    },
-    {
-      "title": "Top clean energy wins from the midterm elections",
-      "summary": "The top story from Tuesday’s elections is clear: Democrats won big-time on the national level, dominating U.S.",
-      "link": "https://www.canarymedia.com/articles/politics/top-clean-energy-wins-midterms",
-      "image_url": "https://img.canarymedia.com/content/uploads/Boston-election-night-party_GettyImages-2303015430.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=01fa67acf6acb319fcd22d8479680933",
-      "source": "Canary Media",
-      "published": "2026-11-04T22:30:00+00:00"
-    },
-    {
-      "title": "Hakeem Jeffries Is Bankrolled by the Most Controversial Tech Companies in Existence",
-      "summary": "\"The same corporate donors give to both sides so they win regardless of electoral outcomes.\"",
-      "link": "https://futurism.com/future-society/hakeem-jeffries-donors-corporate-controversial-tech-companies",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/11/hakeem-jeffries-bankrolled-tech.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-11-04T21:32:35+00:00"
     }
   ]
 }
