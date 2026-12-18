@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-17T04:41:28.634850+00:00",
+  "lastUpdated": "2026-12-18T03:57:18.052210+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 214
+      "count": 215
     },
     {
       "name": "Positive News",
       "site": "https://www.positive.news",
       "color": "#E0A21B",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Reasons to be Cheerful",
@@ -23,19 +23,19 @@
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 63
+      "count": 62
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 27
+      "count": 29
     },
     {
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 35
+      "count": 34
     },
     {
       "name": "Futurism",
@@ -45,6 +45,86 @@
     }
   ],
   "articles": [
+    {
+      "title": "UK students are pushing fossil fuel recruitment off campus",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Oil and gas companies have lost their booths at the careers fair at 19 of 147 UK universities.",
+      "link": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/london-2023-ucl-east-library-Depositphotos_754618130_S.jpg",
+      "source": "The Optimist Daily",
+      "published": "2026-12-18T00:00:51+00:00"
+    },
+    {
+      "title": "One garment, one material: inside a design approach to recyclable clothing",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM In 2025, recycled textiles accounted for 0.76 percent of global fiber production, according to Textile Exchange’s Materials Market Report 2026.",
+      "link": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Screenshot-2026-12-17-at-35250-PM-1024x676.png",
+      "source": "The Optimist Daily",
+      "published": "2026-12-18T00:00:37+00:00"
+    },
+    {
+      "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+      "summary": "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife corridor through the world’s largest wetland.",
+      "link": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-17T19:30:42+00:00"
+    },
+    {
+      "title": "The long, slow boil of California’s rooftop solar market",
+      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack.",
+      "link": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+      "image_url": "https://img.canarymedia.com/content/uploads/16-x-9-1.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=06eb48ed73543ec1bf633ef0c2258260",
+      "source": "Canary Media",
+      "published": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+      "summary": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her.",
+      "link": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-22.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-17T15:22:24+00:00"
+    },
+    {
+      "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+      "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies.",
+      "link": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/20261009_HWA_071-Andy-Manis_Original-file-2.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-17T14:00:31+00:00"
+    },
+    {
+      "title": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
+      "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
+      "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Curahuara-de-Carangas-church-by-U.S.-Embassy-and-Jose-Ignacio-Camacho-CC-BY-SA-3.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-17T12:30:08+00:00"
+    },
+    {
+      "title": "30 years later, Kim Stanley Robinson reflects on his ‘Mars’ trilogy",
+      "summary": "Kim Stanley Robinson’s Mars trilogy, the book series that became the renowned science fiction author’s first breakout success, begins in the year 2026.",
+      "link": "https://grist.org/culture/30-years-later-kim-stanley-robinson-reflects-on-his-mars-trilogy/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/12/mars-trilogy-divider-red.png",
+      "source": "Grist",
+      "published": "2026-12-17T09:30:00+00:00"
+    },
+    {
+      "title": "South Korea wants to ditch coal. It won’t be easy.",
+      "summary": "One of the world’s largest producers of coal-fired electricity plans to all but abandon that fuel within 13 years .",
+      "link": "https://grist.org/economics/south-korea-wants-to-ditch-coal-it-wont-be-easy/",
+      "image_url": "https://grist.org/wp-content/uploads/2026/12/south-korea-coal-plants-retire-electricity-.jpeg",
+      "source": "Grist",
+      "published": "2026-12-17T09:00:00+00:00"
+    },
+    {
+      "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
+      "summary": "At a Bionic and the Wires concert, the headliners aren’t human. Instead, mushrooms — lion’s mane, oyster and button — generate the signals that drive a band of bionic arms.",
+      "link": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/Brian-House.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-17T08:00:32+00:00"
+    },
     {
       "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Take the cost out of giving birth and more mothers survive. Lebanon and Sierra Leone, two countries a continent apart with very different health systems, have both driven maternal mortality to historic lows, and both credit the same lever: care that pregnant…",
@@ -3164,86 +3244,6 @@
       "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Pedro-Moro-shakes-hands-with-Matheus-Reginaldo-Celestino-whose-money-Moro-returned-credit-Pedro-Moro-supplied-to-the-media.jpg",
       "source": "Good News Network",
       "published": "2026-11-06T16:30:31+00:00"
-    },
-    {
-      "title": "Podcast Transcript November 6th, 2026— 2 coral fragments touched in a Stanford lab: a story of healing (plus 9 more solutions)",
-      "summary": "Episode Description: Two coral fragments fell over in a Stanford lab tank and happened to touch, and within days the bleached one started absorbing healthy algae directly through the contact point with its neighbor.",
-      "link": "https://www.optimistdaily.com/2026/11/podcast-transcript-november-6th-2026-2-coral-fragments-touched-in-a-stanford-lab-a-story-of-healing-plus-9-more-solutions/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-12-1024x1024.png",
-      "source": "The Optimist Daily",
-      "published": "2026-11-06T16:30:07+00:00"
-    },
-    {
-      "title": "Venomous Primate Believed Extinct for 100 Years Was Hiding in Plain Sight All Along",
-      "summary": "This big-eyed furball is the Bangka slow loris, a creature that in 2015 was believed to potentially be extinct.",
-      "link": "https://www.goodnewsnetwork.org/venomous-primate-believed-extinct-for-100-years-was-hiding-in-plain-sight-all-along/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Bangka-slow-loris-credit-Gunay-M.E.-CC-4.0.-BY-SA.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-06T14:00:28+00:00"
-    },
-    {
-      "title": "Geothermal Utilities Power Wave of US Affordable Housing with 40% Energy Savings",
-      "summary": "A natural gas utility in Vermont struck a first-in-the-nation deal that will soon be saving customers money by turning to geothermal energy.",
-      "link": "https://www.goodnewsnetwork.org/geothermal-utilities-power-wave-of-us-affordable-housing-with-40-energy-savings/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Geothermal-boring-at-Riggs-Meadow-Housing-Development-credit-Dandelion-Energy-released.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-06T12:30:16+00:00"
-    },
-    {
-      "title": "The wins and weak spots in America's solar supply chain",
-      "summary": "See more from Canary Media’s ​“Chart of the Week” column . Now that solar has become America’s go-to choice for new power plants , the pressure is on to assemble a fully domestic supply chain for the technology.",
-      "link": "https://www.canarymedia.com/articles/clean-energy-manufacturing/us-domestic-solar-supply-chain",
-      "image_url": "https://img.canarymedia.com/content/uploads/COTW-solar-supply-chain.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=10e8d721a785a67db329191192f4bce4",
-      "source": "Canary Media",
-      "published": "2026-11-06T08:30:00+00:00"
-    },
-    {
-      "title": "The Spark: When Communities Own the Land, Housing Stays Affordable",
-      "summary": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time.",
-      "link": "https://reasonstobecheerful.world/the-spark-community-land-trusts/",
-      "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3d8.png",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-11-06T08:00:21+00:00"
-    },
-    {
-      "title": "Good News in History, November 6",
-      "summary": "809 years ago today, the Charter of the Forest was signed in England by King Henry III. This law document is sometimes described as the sister of the Magna Carta, and granted rights of free men to use the forests of England once reserved for King William I and his descendants.",
-      "link": "https://www.goodnewsnetwork.org/events061106/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/The-Forest-Charter.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-06T08:00:00+00:00"
-    },
-    {
-      "title": "What went right this week: the good news that matters",
-      "summary": "Nature was restored at ‘unprecedented scale’, Barbados halted HIV transmission in babies, and a fuel revolution picked up speed, plus more",
-      "link": "https://www.positive.news/society/good-news-stories-from-week-45-of-2026/",
-      "image_url": "https://positivenews.kinsta.cloud/wp-content/uploads/2026/11/iStock-1964386233.jpg",
-      "source": "Positive News",
-      "published": "2026-11-06T05:00:54+00:00"
-    },
-    {
-      "title": "Democrats' state wins open the door for major clean energy progress",
-      "summary": "Democrats' historic wins in Tuesday’s midterm elections will give them control of Congress and a chance to combat the Trump administration’s anti-climate agenda, but the president’s veto power will limit their options.",
-      "link": "https://www.canarymedia.com/articles/politics/democrat-state-wins-clean-energy-progress",
-      "image_url": "https://img.canarymedia.com/content/uploads/AP26309113540785.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=4de4ff0b0bbc464f6d6ac42310ed298f",
-      "source": "Canary Media",
-      "published": "2026-11-06T00:30:00+00:00"
-    },
-    {
-      "title": "Solar kits are changing what disaster relief looks like",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every morning in the camp at Teknaf, Bangladesh, Mohammed Saber climbs to the roof of his family’s bamboo-and-tarpaulin home and sets out a single rectangular solar panel.",
-      "link": "https://www.optimistdaily.com/2026/11/solar-kits-are-changing-what-disaster-relief-looks-like/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/solar-panel-panel-solar-energy-Depositphotos_874538412_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-11-06T00:00:13+00:00"
-    },
-    {
-      "title": "The best places to volunteer this Thanksgiving: 17 options for every schedule",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM There’s a particular kind of motivation that kicks in around the holidays.",
-      "link": "https://www.optimistdaily.com/2026/11/the-best-places-to-volunteer-this-thanksgiving-17-options-for-every-schedule/",
-      "image_url": "https://www.optimistdaily.com/wp-content/uploads/concept-giving-homeless-people-reach-Depositphotos_726148770_S.jpg",
-      "source": "The Optimist Daily",
-      "published": "2026-11-06T00:00:00+00:00"
     }
   ]
 }
