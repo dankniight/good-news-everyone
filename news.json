@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-18T03:57:18.052210+00:00",
+  "lastUpdated": "2026-12-19T03:53:21.408382+00:00",
   "sources": [
     {
       "name": "Good News Network",
       "site": "https://www.goodnewsnetwork.org",
       "color": "#2E8B57",
-      "count": 215
+      "count": 211
     },
     {
       "name": "Positive News",
@@ -17,25 +17,25 @@
       "name": "Reasons to be Cheerful",
       "site": "https://reasonstobecheerful.world",
       "color": "#3B82C4",
-      "count": 26
+      "count": 27
     },
     {
       "name": "The Optimist Daily",
       "site": "https://www.optimistdaily.com",
       "color": "#B84F94",
-      "count": 62
+      "count": 63
     },
     {
       "name": "Grist",
       "site": "https://grist.org",
       "color": "#6F8A2B",
-      "count": 29
+      "count": 28
     },
     {
       "name": "Canary Media",
       "site": "https://www.canarymedia.com",
       "color": "#1799A6",
-      "count": 34
+      "count": 37
     },
     {
       "name": "Futurism",
@@ -45,6 +45,94 @@
     }
   ],
   "articles": [
+    {
+      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
+      "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more.",
+      "link": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
+      "image_url": "https://img.canarymedia.com/content/uploads/Solar-panels-and-cows-Hinesburg-Vermont_GettyImages-451565276.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=09d8259eb4dd0679ab648205992b8379",
+      "source": "Canary Media",
+      "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "title": "The 10 biggest US clean energy stories of 2026",
+      "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew.",
+      "link": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+      "image_url": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e",
+      "source": "Canary Media",
+      "published": "2026-12-18T16:42:00+00:00"
+    },
+    {
+      "title": "Podcast Transcript December 18th, 2026— Free birth care, safer social feeds and fewer oil imports: our last roundup of 2026",
+      "summary": "Episode Description: For the first time, electric cars outsold gas-only cars across the EU over a full year, and between March and August they saved Europe $3.1 billion in oil imports.",
+      "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
+      "image_url": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-15-1024x1024.png",
+      "source": "The Optimist Daily",
+      "published": "2026-12-18T16:30:35+00:00"
+    },
+    {
+      "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+      "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe.",
+      "link": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/tasc_a_2661195_f0001_oc-Copy.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-18T16:30:28+00:00"
+    },
+    {
+      "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They’re Creating Hopeless Corporate Gridlock",
+      "summary": "\"In one day, the [AI] team asked another agent for permission 61,435 times.\"",
+      "link": "https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/anthropic-ai-agents-corporate-gridlock.jpg?quality=85&w=2048",
+      "source": "Futurism",
+      "published": "2026-12-18T15:46:34+00:00"
+    },
+    {
+      "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+      "summary": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river.",
+      "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-18T14:00:32+00:00"
+    },
+    {
+      "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+      "summary": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season.",
+      "link": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-Bryan-Carbone-1.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-18T12:30:50+00:00"
+    },
+    {
+      "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+      "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world.",
+      "link": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-18T11:30:12+00:00"
+    },
+    {
+      "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+      "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials.",
+      "link": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+      "image_url": "https://img.canarymedia.com/content/uploads/First-Solar-logo-on-phone_GettyImages-2287299576.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=f553b1e759ab2ed351ddbc9f19cd241f",
+      "source": "Canary Media",
+      "published": "2026-12-18T08:30:00+00:00"
+    },
+    {
+      "title": "The Traveling Museum of Palestinian Nature",
+      "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation.",
+      "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+      "image_url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/bat-palestine-museum.jpg",
+      "source": "Reasons to be Cheerful",
+      "published": "2026-12-18T08:00:27+00:00"
+    },
+    {
+      "title": "Good News in History, December 18",
+      "summary": "31 years ago today, the Chauvet-Pont-d’Arc Caves were discovered in southern France containing remarkable cave paintings that are roughly 32,000 years old, the earliest-known and best-preserved cave art and engravings in the world.",
+      "link": "https://www.goodnewsnetwork.org/events061218/",
+      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/01/Chauvet-horses-cave-painting-pubdomain.jpg",
+      "source": "Good News Network",
+      "published": "2026-12-18T08:00:00+00:00"
+    },
     {
       "title": "UK students are pushing fossil fuel recruitment off campus",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Oil and gas companies have lost their booths at the careers fair at 19 of 147 UK universities.",
@@ -3156,94 +3244,6 @@
       "image_url": "https://futurism.com/wp-content/uploads/2026/11/awful-google-turn-off-ai-overviews.jpg?quality=85&w=2048",
       "source": "Futurism",
       "published": "2026-11-08T14:51:00+00:00"
-    },
-    {
-      "title": "Lucky Bird Found in Storm Drain a Mile From Home After Passing Driver Happens to Spot it Hopping in",
-      "summary": "A pet budgie that vanished when a storm blew open a kitchen window was found hiding in a storm drain a mile from home.",
-      "link": "https://www.goodnewsnetwork.org/lucky-bird-found-in-storm-drain-a-mile-from-home/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Bird-rescued-from-sewer-pipe-RSPCA-and-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-08T14:08:15+00:00"
-    },
-    {
-      "title": "Good News in History, November 8",
-      "summary": "61 years ago today, the ironically-named Murder Act of 1965 is given Royal Assent, formally abolishing the death penalty in the United Kingdom for almost all crimes.",
-      "link": "https://www.goodnewsnetwork.org/events061108/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Palaec-of-Westminster-UK-Parliament-credit-Terr-Ott-CC-2.0.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-08T08:00:00+00:00"
-    },
-    {
-      "title": "Mayor Uses AirTag to Catch Capstone Thief who was Stealing 18th-Century Stones Across the Countryside",
-      "summary": "An English mayor-turned-detective solved the case of a thief who was looting $9,000 worth of historic capstones from a 300-year-old stone village wall—and he used a hi-tech tracker and a little trickery.",
-      "link": "https://www.goodnewsnetwork.org/mayor-uses-airtag-to-catch-capstone-thief/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Councillor-Matt-Smith-with-GPS-AirTag-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-07T21:49:37+00:00"
-    },
-    {
-      "title": "Baby Saved After Racing Heartbeat Detected by Family Doberman",
-      "summary": "A baby’s life was likely saved after his racing heartbeat was detected by the family dog—that wouldn’t stop crying.",
-      "link": "https://www.goodnewsnetwork.org/baby-saved-as-racing-heartbeat-detected-by-pet/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Alexander-with-doberman-who-saved-his-life-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-07T16:58:40+00:00"
-    },
-    {
-      "title": "New Democratic Congressional Majority Preparing Barrage of AI Legislation",
-      "summary": "It's a major indicator of how Democrats hope to govern.",
-      "link": "https://futurism.com/future-society/democratic-majority-ai-legislation-regulation-elections",
-      "image_url": "https://futurism.com/wp-content/uploads/2026/11/democratic-majority-barrage-ai-legislation.jpg?quality=85&w=2048",
-      "source": "Futurism",
-      "published": "2026-11-07T14:50:00+00:00"
-    },
-    {
-      "title": "Adventurer Finally Hugs Mom After 28-Year Walk Around the World From Home in UK",
-      "summary": "A British adventurer who has walked around the world on a 28-year hike has finally reunited with his tearful mother.",
-      "link": "https://www.goodnewsnetwork.org/adventurer-finally-hugs-mom-after-28-year-walk-around-the-world-from-home-in-uk/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Karl-Bushby-reunites-with-mom-after-walking-around-world-–-SWNS.jpeg",
-      "source": "Good News Network",
-      "published": "2026-11-07T14:11:37+00:00"
-    },
-    {
-      "title": "These cranberry bogs come with a side of solar",
-      "summary": "It’s cranberry season in southeastern Massachusetts. At bogs throughout the region, growers are collecting the ruby-red berries destined for holiday cakes, juice bottles, and cans of jellied sauce.",
-      "link": "https://grist.org/solutions/these-cranberry-bogs-come-with-a-side-of-solar/",
-      "image_url": "https://grist.org/wp-content/uploads/2026/09/michigan-corn-resized.jpeg?quality=75&strip=all&w=768",
-      "source": "Grist",
-      "published": "2026-11-07T14:00:00+00:00"
-    },
-    {
-      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
-      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-7-2026/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-07T11:00:33+00:00"
-    },
-    {
-      "title": "Good News in History, November 7",
-      "summary": "17 years ago today, Utah Jazz coach Jerry Sloan became the first in professional basketball history to win 1,000 games with a single team.",
-      "link": "https://www.goodnewsnetwork.org/events061107/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Jerry-Sloan-in-2010-credit-Stephanie-Young-Merzel-CC-2.0.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-07T08:00:00+00:00"
-    },
-    {
-      "title": "People Around the World Help Buy Royal Estate for Wildlife Conservation",
-      "summary": "The curlew, mountain bumblebee, lapwing, and other wading birds are just some of the animals calling a one-of-a-kind noble estate home.",
-      "link": "https://www.goodnewsnetwork.org/people-around-the-world-help-buy-royal-estate-for-wildlife-conservation/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-drone-image-of-the-site-of-the-Bronze-Age-Lordenshaw-Hill-Fort-credit-The-Wildlife-Trusts-©.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-06T21:16:55+00:00"
-    },
-    {
-      "title": "Man Spends 12 Days Returning Lost Cash a Laborer Needed for His Daughter",
-      "summary": "A man in southern Brazil was surprised to find a wad of cash on the ground in a public plaza with no one around looking for it.",
-      "link": "https://www.goodnewsnetwork.org/man-spends-12-days-returning-lost-cash-a-laborer-needed-for-his-daughter/",
-      "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Pedro-Moro-shakes-hands-with-Matheus-Reginaldo-Celestino-whose-money-Moro-returned-credit-Pedro-Moro-supplied-to-the-media.jpg",
-      "source": "Good News Network",
-      "published": "2026-11-06T16:30:31+00:00"
     }
   ]
 }
